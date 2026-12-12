@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Between Us · Conversation</title>
+  <link rel="stylesheet" href="avatar.css">
+  <link rel="stylesheet" href="chat.css">
+  <link rel="stylesheet" href="layouts.css">
+  <script defer src="avatar.js"></script>
+  <script defer src="studio.js"></script>
+  <script defer src="chat.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <img class="brand-robot" src="/between_us_project_backup/assets/robot.png" width="52" height="52" alt="">
+    <div><h1>Between Us</h1><p>A little space for reflection.</p></div>
+    <fieldset id="layout-picker" aria-label="Preview layout" hidden>
+      <label><input type="radio" name="layout" value="a"><span>A · Companion</span></label>
+      <label><input type="radio" name="layout" value="b"><span>B · Conversation</span></label>
+    </fieldset>
+  </header>
+  <main class="companion">
+    <section class="preview" aria-labelledby="preview-title">
+      <div class="heading"><h2 id="preview-title">Your companion</h2><span id="status" role="status">Resting</span></div>
+      <div class="stage">
+        <div class="mat"><div id="avatar" class="avatar" role="img" aria-label="Character portrait"></div></div>
+      </div>
+      <details class="settings">
+        <summary>Portrait &amp; motion</summary>
+        <div class="settings-body">
+          <div class="playback motion"><button id="pause" type="button" aria-pressed="false">Pause motion</button><button id="blink" class="quiet" type="button" disabled>Preview blink</button></div>
+          <label for="pack">Artwork</label>
+          <select id="pack"></select>
+          <fieldset><legend>Preview state</legend>
+            <div id="states" class="segments">
+              <button type="button" data-state="resting" aria-pressed="true">Resting</button>
+              <button type="button" data-state="listening" aria-pressed="false">Listening</button>
+              <button type="button" data-state="speaking" aria-pressed="false">Speaking</button>
+            </div>
+          </fieldset>
+          <fieldset><legend id="frames-title">Resting portrait</legend>
+            <div id="frames" class="frames"></div>
+            <p>Choose the expression for this state.</p>
+          </fieldset>
+          <label for="blink-frame">Blink frame</label>
+          <select id="blink-frame"></select>
+          <p>Choose a closed-eye frame only if the artwork has one.</p>
+        </div>
+      </details>
+    </section>
+    <section class="chat" aria-labelledby="chat-title">
+      <h2 id="chat-title">Our conversation</h2>
+      <div class="transcript" role="log" aria-label="Messages" aria-live="polite" tabindex="0">
+        <div id="empty-chat"><p>Your conversation will appear here.</p></div>
+        <div id="messages"></div>
+      </div>
+      <form id="chat-form">
+        <label for="message">Your message</label>
+        <div class="compose"><input id="message" type="text" required maxlength="2000" autocomplete="off" placeholder="Share a fictional experience…"><button class="send" type="submit">Send</button></div>
+      </form>
+      <p id="chat-status" role="status"></p>
+      <div class="voice-controls">
+        <div><label for="voice">Voice on this Mac</label><select id="voice"></select></div>
+        <div class="playback speech-controls">
+          <button id="play-reply" type="button" disabled>Play reply</button>
+          <button id="stop-reply" class="quiet" type="button" disabled>Stop</button>
+        </div>
+      </div>
+      <p id="voice-note" role="status">Replies stay silent until you choose Play reply.</p>
+    </section>
+  </main>
+</body>
+</html>

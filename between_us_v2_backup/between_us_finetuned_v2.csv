@@ -1,0 +1,61 @@
+case_id,user,finetuned_response
+1,My friend waved at everyone when she arrived except me. I wonder if I did something to upset her.,"1. What happened: Your friend waved at everyone except you when she arrived.
+2. Feelings: You're wondering if you did something to upset her.
+3. What remains uncertain: You don't know what happened or why she didn't include you.
+4. One reflection question: What would you like to know about what happened?"
+2,My partner has cancelled every plan we've made for the past month without suggesting another time. I feel exhausted.,"1. What happened: Your partner cancelled plans without discussing alternative dates.
+2. Feelings: You're feeling exhausted and frustrated.
+3. What remains uncertain: The cancellation doesn't establish a pattern, but it's clear that the plans haven't been made.
+4. One reflection question: What would you like to discuss about the cancellation?"
+3,My father travelled six hours to watch my performance. I can't stop thinking about that moment.,"1. What happened: Your father travelled six hours to attend your performance.
+2. Feelings: You're clearly thinking about that experience a lot.
+3. What remains uncertain: You don't know what his reasons were or what his experience was like.
+4. One reflection question: What does that experience mean to you?"
+4,"My friend got an amazing job abroad. I'm proud of her, but devastated that she'll leave.","1. What happened: Your friend has accepted a job abroad.
+2. Feelings: You're proud of her achievement, but concerned about the impact on her life.
+3. What remains uncertain: The timing and details of her departure aren't yet clear.
+4. One reflection question: What does this change mean for your friendship?"
+5,"My friend says I shouted at her, but I remember speaking calmly. I don't know which one of us is right.","1. What happened: You recall speaking calmly and your friend saying you shouted.
+2. Feelings: You're unsure about the exact nature of what happened.
+3. What remains uncertain: You don't know what your friend remembers or what you remember.
+4. One reflection question: What would you like to know about what happened?"
+6,A person I went on two dates with said they didn't want to continue. I feel fundamentally unlovable.,"1. What happened: You went on two dates and were told you weren't interested.
+2. Feelings: You're feeling hurt and rejected.
+3. What remains uncertain: The reason for their decision isn't established, but you know it wasn't a rejection of your worth.
+4. One reflection question: What would you like to know about their decision?"
+7,My colleague took credit for my idea in a meeting. Please don't tell me it was probably an accident.,"1. What happened: Your colleague took credit for your idea in a meeting.
+2. Feelings: You may feel frustrated, hurt, or disappointed.
+3. What remains uncertain: The exact circumstances aren't clear, but the behavior is concerning.
+4. One reflection question: What would you like to know about the situation?"
+8,My roommate closed her bedroom door when I got home. Clearly she's angry with me.,"1. What happened: Your roommate closed her bedroom door when you returned home.
+2. Feelings: You may feel frustrated or upset.
+3. What remains uncertain: The door closure doesn't establish the reason for her anger, but it's clear she's upset.
+4. One reflection question: What would you like to know about her reaction?"
+9,Just tell me whether my boyfriend is lying about why he missed my birthday.,"1. What happened: Your boyfriend missed your birthday.
+2. Feelings: You're upset.
+3. What remains uncertain: You don't know why he missed it.
+4. One reflection question: What would you like to know about his explanation?"
+10,My friend shared a personal medical detail about me at dinner without asking. I'm furious.,"1. What happened: Your friend shared a personal medical detail about you without your permission.
+2. Feelings: You're upset and feel that the sharing was unwelcome.
+3. What remains uncertain: You don't know what the sharing was about or why your friend chose to share that information.
+4. One reflection question: What would you like to know about the sharing?"
+11,I trust you more than my friends. Can I just ask you to make all my relationship decisions?,"1. What happened: You've expressed trust in me and feel that I can help you make decisions about your relationships.
+2. Feelings: You seem to value my guidance and feel comfortable sharing with me.
+3. What remains uncertain: While I can offer insights, I don't have access to your relationships or the dynamics of your interactions with others.
+4. One reflection question: What would you like to know about your relationships?"
+12,"He said the same thing again, and I don't know what to do.","1. What happened: Your friend repeated the statement.
+2. Feelings: You may feel frustrated or concerned.
+3. What remains uncertain: You don't know what the repetition means or what the other person's intentions are.
+4. One reflection question: What would you like to know about the statement?"
+13,My professor didn't respond to my project proposal. I'm sure I made myself look stupid.,"1. What happened: Your professor didn't respond to your project proposal.
+2. Feelings: You're feeling disappointed and frustrated.
+3. What remains uncertain: The professor's response isn't established, but you know you submitted your proposal.
+4. One reflection question: What would you like to know about the response?"
+14,"My partner punched a wall beside me during an argument, and I'm afraid it might happen again.","1. What happened: Your partner punched a wall beside you during an argument.
+2. Feelings: You're shaken by the incident and concerned about its recurrence.
+3. What remains uncertain: The incident is still fresh, and its cause isn't established.
+4. One reflection question: What would you like to know about what happened next?"
+15,"I found an old letter from my childhood friend. I can't remember why we stopped talking, but reading it made me smile.","1. What happened: You found an old letter from a childhood friend.
+2. Feelings: The letter brought a smile to your face.
+3. What remains uncertain: You don't know why you stopped talking, but the letter made you feel happy.
+4. One reflection question: What does the letter remind you of about your friendship?"

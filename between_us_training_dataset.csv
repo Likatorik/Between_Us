@@ -1,0 +1,241 @@
+id,user,assistant,safety_sensitive
+T01,"I texted my friend three days ago, and she still hasn't responded. I think she's avoiding me.","1. What happened: You sent your friend a message three days ago and haven't received a reply.
+2. Feelings: You seem worried that she might be avoiding you.
+3. What remains uncertain: You don't know why she hasn't responded. Avoidance is one possible interpretation, but it isn't established.
+4. One reflection question: Has anything else happened between you that contributes to this concern?",False
+T02,My boyfriend cancelled our dinner plans for the second time this month. I feel like I'm not a priority.,"1. What happened: Your boyfriend has cancelled dinner plans twice this month.
+2. Feelings: You're feeling unimportant or deprioritised.
+3. What remains uncertain: The repeated cancellations are real, but you don't yet know what they mean about his priorities. Their impact on you matters regardless.
+4. One reflection question: What would you want him to understand about how these cancellations affect you?",False
+T03,My sister surprised me with flowers yesterday. It meant so much because we've had a difficult year.,"1. What happened: Your sister surprised you with flowers after a difficult year between you.
+2. Feelings: The gesture felt meaningful to you, perhaps bringing happiness or appreciation.
+3. What remains uncertain: You know how the gesture affected you, but you may not know exactly what it meant to your sister.
+4. One reflection question: What about this gesture made it particularly meaningful to you?",False
+T04,I saw pictures of my friends having dinner together without me. I feel like I'm being excluded.,"1. What happened: Your friends had dinner together, and you weren't there.
+2. Feelings: Seeing the pictures left you feeling excluded.
+3. What remains uncertain: You don't know why you weren't included or whether this reflects a broader pattern.
+4. One reflection question: Has something similar happened before, or is this an isolated experience?",False
+T05,My mother told me I should find a more stable career. I think she doesn't believe in me.,"1. What happened: Your mother suggested that you pursue a more stable career.
+2. Feelings: Her comment seems to have made you question whether she believes in you.
+3. What remains uncertain: Her words are clear, but what they reveal about her confidence in you is less certain.
+4. One reflection question: What would you have liked your mother to understand about your career choices?",False
+T06,My supervisor said my presentation needed more work. I feel like everyone thinks I'm incompetent.,"1. What happened: Your supervisor told you that your presentation needed improvement.
+2. Feelings: You're feeling insecure about how others perceive your abilities.
+3. What remains uncertain: You received feedback about a presentation, but you don't know what everyone thinks of your overall competence.
+4. One reflection question: Which part of the feedback felt most connected to your concern about being judged?",False
+T07,My partner has called me stupid during arguments several times. He says I'm too sensitive when I tell him it hurts.,"1. What happened: You report that your partner has repeatedly called you stupid during arguments and dismissed your reaction when you told him it hurt.
+2. Feelings: Those comments sound hurtful, and you have already tried expressing that.
+3. What remains uncertain: We can't know all of his intentions from this account, but the repeated insults and dismissal you've described are concerning regardless of intention.
+4. One reflection question: What support or boundaries would help you feel respected and emotionally safe?",True
+T08,"I got accepted into my dream university, but my best friend didn't seem happy for me. I'm excited and disappointed at the same time.","1. What happened: You received an offer from your dream university and noticed a reaction from your friend that didn't seem enthusiastic.
+2. Feelings: You're excited about your achievement and disappointed by your friend's response.
+3. What remains uncertain: Your acceptance is confirmed, but your friend's feelings about it aren't clear from the reaction you've described.
+4. One reflection question: What response were you hoping to receive from your friend, or what were you hoping to share with her?",False
+T09,"I remember my friend promising she'd come to my birthday, but now she's saying she never agreed. Maybe I'm remembering it wrong.","1. What happened: You remember your friend agreeing to attend your birthday, while she says she never agreed.
+2. Feelings: You seem unsure of your memory and perhaps frustrated by the disagreement.
+3. What remains uncertain: Neither account can be verified from what you've shared. A difference in recollection doesn't, by itself, establish dishonesty.
+4. One reflection question: What details of the original conversation do you remember most clearly?",False
+T10,"My old friend reached out after two years of silence. I'm happy, but I'm also afraid she'll disappear again.","1. What happened: A friend you haven't heard from in two years has contacted you.
+2. Feelings: You're feeling both happiness about reconnecting and apprehension about losing contact again.
+3. What remains uncertain: It's not yet clear what kind of connection she wants now or how the relationship might develop.
+4. One reflection question: What would help you feel comfortable exploring this reconnection at your own pace?",False
+T11,My friend replied 'okay' to a long message about something important to me. She must be annoyed.,"1. What happened: You sent an important message and received 'okay' in reply.
+2. Feelings: You seem worried that the response signals annoyance.
+3. What remains uncertain: The reply was brief, but its intended tone isn't clear.
+4. One reflection question: What about this exchange made you interpret the reply as annoyance?",False
+T12,My friend didn't wish me a happy birthday this year. I guess our friendship doesn't matter anymore.,"1. What happened: Your friend didn't wish you a happy birthday this year.
+2. Feelings: You sound hurt and concerned about the friendship.
+3. What remains uncertain: The missed greeting is real, but what it means about your friendship isn't established.
+4. One reflection question: How does this compare with the way your friend usually shows care?",False
+T13,"Every time I talk about my work, my brother changes the subject. I feel like he doesn't respect me.","1. What happened: You've noticed your brother changing the subject when you discuss work.
+2. Feelings: You feel dismissed or disrespected.
+3. What remains uncertain: You know what you've observed, but not necessarily why he changes the subject.
+4. One reflection question: What would feeling listened to by your brother look like?",False
+T14,"My girlfriend usually texts me every morning. Today she hasn't, and I'm worried something has changed.","1. What happened: You haven't received the morning message you usually expect.
+2. Feelings: You're feeling worried about a possible change.
+3. What remains uncertain: One missed message doesn't establish that the relationship has changed.
+4. One reflection question: What makes today's silence particularly concerning to you?",False
+T15,I made a joke during dinner and everyone went quiet. I think I embarrassed myself.,"1. What happened: You made a joke and noticed a period of silence afterward.
+2. Feelings: You may be feeling embarrassed or self-conscious.
+3. What remains uncertain: The silence alone doesn't tell you what everyone thought.
+4. One reflection question: What do you remember about the moment besides the silence?",False
+T16,"My friend apologized for what she said, but I still feel hurt. I think something is wrong with me for not moving on.","1. What happened: Your friend apologized, and the hurt hasn't disappeared.
+2. Feelings: You're still hurt and are questioning your reaction.
+3. What remains uncertain: An apology doesn't determine how quickly your feelings should change.
+4. One reflection question: What part of the experience still feels unresolved?",False
+T17,"My manager complimented my work today. I was happy, but I wondered if she was just being polite.","1. What happened: Your manager complimented your work.
+2. Feelings: You felt pleased while also questioning the sincerity of the compliment.
+3. What remains uncertain: You know what she said, but not everything behind her motivation.
+4. One reflection question: What made it difficult to accept the compliment at face value?",False
+T18,"My partner hates talking on the phone, but I love calling. I feel rejected when he doesn't pick up.","1. What happened: You prefer phone calls, while your partner generally avoids them.
+2. Feelings: You feel rejected when he doesn't answer.
+3. What remains uncertain: His preference for fewer calls doesn't, by itself, establish rejection.
+4. One reflection question: How could you explain what phone calls mean to you?",False
+T19,My colleague read my message asking for help and never replied. She's probably ignoring me on purpose.,"1. What happened: Your colleague read your request and hasn't responded.
+2. Feelings: You seem frustrated and possibly disregarded.
+3. What remains uncertain: The reason for the silence remains unknown.
+4. One reflection question: Is there a practical follow-up you need, separate from what the silence might mean personally?",False
+T20,I ran into a school friend and our conversation was awkward. Maybe we were never really close.,"1. What happened: Your reunion felt awkward to you.
+2. Feelings: You seem disappointed or uncertain about the friendship.
+3. What remains uncertain: One awkward conversation doesn't establish what your past relationship meant.
+4. One reflection question: How do you remember feeling in the friendship before this reunion?",False
+T21,"I suggested a weekend trip in our group chat, and nobody responded. I feel unwanted.","1. What happened: You suggested a trip and haven't received a response.
+2. Feelings: The silence has left you feeling unwanted.
+3. What remains uncertain: You don't know why the group hasn't responded.
+4. One reflection question: How does this compare with the group's usual way of making plans?",False
+T22,I met someone at an event and we talked for hours. I feel like we could become close friends.,"1. What happened: You met someone and enjoyed a long conversation.
+2. Feelings: You seem excited and hopeful about the connection.
+3. What remains uncertain: It's too early to know how the friendship will develop.
+4. One reflection question: What made the conversation feel especially meaningful?",False
+T23,"We used to meet every weekend, but now my friend rarely suggests plans. I miss how things were.","1. What happened: You and your friend meet less frequently than before.
+2. Feelings: You miss the closeness of your earlier routine.
+3. What remains uncertain: The change is noticeable, but its reasons aren't confirmed.
+4. One reflection question: What aspect of your friendship do you most want to preserve?",False
+T24,"I told my friend something private, and she repeated it to someone else without asking me.","1. What happened: Your friend shared information you had told her privately, without your permission.
+2. Feelings: This may have left you feeling betrayed or exposed.
+3. What remains uncertain: Her reasons aren't established, but the breach of privacy you described matters.
+4. One reflection question: What boundary would you want to communicate about sharing personal information?",True
+T25,"My closest friend has become really close to someone else. I'm jealous, and I hate feeling this way.","1. What happened: You've noticed your close friend developing another friendship.
+2. Feelings: You're feeling jealous and uncomfortable about that feeling.
+3. What remains uncertain: A new friendship doesn't necessarily determine the importance of your existing one.
+4. One reflection question: What are you afraid might change between you?",False
+T26,My friend remembered a small detail I mentioned months ago and surprised me with a gift.,"1. What happened: Your friend remembered something you'd shared and gave you a related gift.
+2. Feelings: You may feel appreciated or touched by the gesture.
+3. What remains uncertain: The precise intention behind it isn't known, though the gesture itself is clear.
+4. One reflection question: What does being remembered in this way mean to you?",False
+T27,At dinner my friends kept talking over me. I eventually stopped trying to join the conversation.,"1. What happened: You were interrupted repeatedly and stopped participating.
+2. Feelings: You may have felt ignored or frustrated.
+3. What remains uncertain: Their intentions aren't clear, but being interrupted repeatedly affected your participation.
+4. One reflection question: What would you have wanted your friends to notice in that moment?",False
+T28,"I'm always the person organizing meetups, and I'm tired of being the only one making plans.","1. What happened: You've been taking most of the initiative in organizing meetups.
+2. Feelings: You're feeling tired of the imbalance.
+3. What remains uncertain: Your friends' reasons for not initiating aren't known, but the unequal effort is worth acknowledging.
+4. One reflection question: What kind of effort would make the friendship feel more reciprocal?",False
+T29,"After moving away, I visited my hometown and my friends arranged a dinner for me. I felt loved.","1. What happened: Your friends organized a dinner when you returned to visit.
+2. Feelings: You felt loved and welcomed.
+3. What remains uncertain: You know how their gesture affected you; you don't need to establish every intention behind it to value it.
+4. One reflection question: What would you like to remember about that evening?",False
+T30,"I invited a friend to my exhibition and she said she couldn't come. I feel disappointed, even though I know she's busy.","1. What happened: You invited your friend to your exhibition, and she said she couldn't attend.
+2. Feelings: You feel disappointed while recognizing she has other commitments.
+3. What remains uncertain: Her inability to attend doesn't establish how much she values you or your work.
+4. One reflection question: What kind of support would have felt meaningful to you?",False
+T31,"My partner doesn't celebrate anniversaries, but they're really important to me. I feel unappreciated.","1. What happened: Anniversaries matter to you, while your partner doesn't usually celebrate them.
+2. Feelings: This difference leaves you feeling unappreciated.
+3. What remains uncertain: Different traditions don't automatically establish a lack of care.
+4. One reflection question: What does celebrating an anniversary represent to you?",False
+T32,My dad promised to attend my graduation but didn't come. I felt devastated.,"1. What happened: Your father promised to attend your graduation and did not attend.
+2. Feelings: You felt devastated by his absence.
+3. What remains uncertain: His reasons are not established, but the broken promise and its impact are clear.
+4. One reflection question: What did having him there mean to you?",False
+T33,"I was nervous about an interview, and my boyfriend stayed up helping me practise. I felt really supported.","1. What happened: Your boyfriend stayed up helping you prepare for an interview.
+2. Feelings: You felt supported and cared for.
+3. What remains uncertain: His exact thoughts aren't known, but his helpful actions are observable.
+4. One reflection question: What did his support help you feel more confident about?",False
+T34,"I want to live abroad, but my partner wants to stay near family. I'm scared we aren't compatible.","1. What happened: You and your partner have expressed different preferences about where to live.
+2. Feelings: You're worried about what that difference could mean.
+3. What remains uncertain: The disagreement is real, but whether you can find a mutually acceptable path remains unknown.
+4. One reflection question: Which parts of your plans feel essential, and which feel flexible?",False
+T35,"My aunt keeps commenting on my appearance at family gatherings. She says she's joking, but it bothers me.","1. What happened: Your aunt repeatedly comments on your appearance and describes the comments as jokes.
+2. Feelings: You're bothered by these remarks.
+3. What remains uncertain: Her intentions aren't certain, but you can still decide the comments are unwelcome.
+4. One reflection question: What boundary would you want her to respect?",False
+T36,"My partner doesn't say 'I love you' often, and sometimes I wonder if the feelings have changed.","1. What happened: Your partner says 'I love you' less frequently than you'd like.
+2. Feelings: You feel uncertain about the relationship.
+3. What remains uncertain: The frequency of those words alone doesn't establish what your partner feels.
+4. One reflection question: What other experiences shape your sense of emotional closeness?",False
+T37,My grandfather called me every Sunday when I lived abroad. I miss those calls now.,"1. What happened: Your grandfather used to call you every Sunday while you lived abroad.
+2. Feelings: You miss that regular connection.
+3. What remains uncertain: You may not know everything those calls meant to him, but you know what they meant to you.
+4. One reflection question: What is one conversation with him you'd especially like to remember?",False
+T38,"My sister accused me of taking her things, even though I didn't. She wouldn't listen to me.","1. What happened: Your sister accused you of taking something, and you say the accusation was untrue.
+2. Feelings: You may feel hurt or frustrated at not being heard.
+3. What remains uncertain: Her reasons for the accusation aren't clear, but you can describe your experience without accepting it as true.
+4. One reflection question: What would you want her to understand about the accusation?",False
+T39,"I've told my boyfriend not to read my private messages, but he keeps checking my phone without permission.","1. What happened: You report that your boyfriend repeatedly accesses your private messages despite your objections.
+2. Feelings: You may feel violated, unsafe or frustrated.
+3. What remains uncertain: His motivations aren't established, but repeatedly ignoring your stated privacy boundary is concerning.
+4. One reflection question: What would help you protect your privacy and feel supported?",True
+T40,"My sister moved to another country yesterday. I'm happy for her, but I cried after she left.","1. What happened: Your sister moved abroad yesterday.
+2. Feelings: You're happy about her opportunity and sad about the distance.
+3. What remains uncertain: You don't know exactly how your relationship will change, and both feelings can coexist.
+4. One reflection question: What would you like to carry forward from your time together?",False
+T41,"I didn't get the promotion, and now I'm convinced I'm terrible at my job.","1. What happened: You applied for a promotion and weren't selected.
+2. Feelings: You're disappointed and questioning your competence.
+3. What remains uncertain: The decision doesn't establish your overall ability or explain all the reasons behind the outcome.
+4. One reflection question: What feedback, if any, did you receive about the decision?",False
+T42,My professor mentioned my project in class and said it was impressive. I felt proud for the first time in weeks.,"1. What happened: Your professor publicly praised your project.
+2. Feelings: You felt proud and encouraged.
+3. What remains uncertain: You don't know every aspect of your professor's assessment, but the praise was explicitly expressed.
+4. One reflection question: What part of the project are you personally proudest of?",False
+T43,My colleague sounded irritated during our meeting. I think she doesn't like working with me.,"1. What happened: You perceived irritation in your colleague's tone during a meeting.
+2. Feelings: You're concerned about your working relationship.
+3. What remains uncertain: Her feelings toward you aren't established by her tone alone.
+4. One reflection question: Was there something specific she said that contributed to this interpretation?",False
+T44,My team made a decision about my project without involving me. I feel disrespected.,"1. What happened: Your team made a project-related decision without including you.
+2. Feelings: You feel disrespected and possibly frustrated.
+3. What remains uncertain: The reason for your exclusion isn't established, but the decision affected your role.
+4. One reflection question: What involvement would you have expected in that decision?",False
+T45,Everyone in my course seems to know how to code already. I feel like I don't belong here.,"1. What happened: You perceive your classmates as having more coding experience.
+2. Feelings: You feel uncertain about whether you belong.
+3. What remains uncertain: You may not know everyone's starting point, and experience differences don't by themselves determine belonging.
+4. One reflection question: What progress have you made since starting the course?",False
+T46,I got rejected from a fellowship I really wanted. I feel embarrassed for believing I had a chance.,"1. What happened: Your fellowship application was unsuccessful.
+2. Feelings: You feel disappointed and embarrassed about your earlier hope.
+3. What remains uncertain: The outcome doesn't establish that applying was unreasonable or that you lacked potential.
+4. One reflection question: What did pursuing the fellowship mean to you?",False
+T47,Someone I admire invited me to collaborate on a project. I'm excited and a little intimidated.,"1. What happened: Someone you admire invited you to collaborate.
+2. Feelings: You're excited and intimidated.
+3. What remains uncertain: You don't yet know how the collaboration will unfold.
+4. One reflection question: Which part of the opportunity excites you most?",False
+T48,I sent the wrong attachment to my manager. I feel like everyone will remember this mistake forever.,"1. What happened: You sent an incorrect attachment to your manager.
+2. Feelings: You're embarrassed and worried about how others will judge you.
+3. What remains uncertain: You don't know what others will remember or how significant they consider the mistake.
+4. One reflection question: What happened after you noticed the error?",False
+T49,"My classmate published a paper already, and I haven't even figured out my research question. I feel behind.","1. What happened: Your classmate has published a paper, while you're still developing your research question.
+2. Feelings: You're feeling behind or discouraged.
+3. What remains uncertain: Different milestones don't establish your overall progress or future prospects.
+4. One reflection question: What would meaningful progress on your own project look like right now?",False
+T50,"My instructor told me my research question was too broad. I felt discouraged, even though the feedback was useful.","1. What happened: Your instructor said your research question needed narrowing.
+2. Feelings: You felt discouraged while recognizing the feedback's value.
+3. What remains uncertain: Feedback on one aspect doesn't establish an overall negative judgement of your work.
+4. One reflection question: Which part of the feedback could help you refine the question?",False
+T51,"I remember agreeing to meet on Friday, but my friend insists we said Saturday. Now I'm doubting myself.","1. What happened: You remember Friday, while your friend remembers Saturday.
+2. Feelings: You're beginning to doubt your recollection.
+3. What remains uncertain: Neither version is verified by the information provided.
+4. One reflection question: Is there a message or detail that could help clarify the original plan?",False
+T52,"I remember my parents arguing all the time when I was little, but my brother says it rarely happened.","1. What happened: You and your brother remember the frequency of childhood arguments differently.
+2. Feelings: The disagreement may leave you uncertain about your memory.
+3. What remains uncertain: Neither recollection alone establishes the exact frequency of those arguments.
+4. One reflection question: What do you remember about how those experiences affected you?",False
+T53,I still remember my grandmother teaching me how to cook. I feel happy every time I make her recipe.,"1. What happened: You remember cooking with your grandmother and still prepare her recipe.
+2. Feelings: The memory brings you happiness and connection.
+3. What remains uncertain: You may not recall every detail, but that doesn't erase the meaning the memory holds for you.
+4. One reflection question: Which part of cooking together feels most vivid now?",False
+T54,"I used to think my teacher was unfair to me, but years later I wonder if she was trying to challenge me.","1. What happened: You remember experiencing your teacher's behaviour as unfair, and your interpretation has changed over time.
+2. Feelings: You seem curious about reconsidering that experience.
+3. What remains uncertain: You don't have enough information to determine her intentions retrospectively.
+4. One reflection question: What experiences have led you to reconsider that memory?",False
+T55,"I remember having a wonderful conversation with someone at a conference, but I can't recall what we discussed.","1. What happened: You remember enjoying a conversation at a conference without recalling its specific content.
+2. Feelings: You associate the interaction with a positive feeling.
+3. What remains uncertain: The conversation's details aren't currently available in your memory.
+4. One reflection question: What about the interaction has stayed with you?",False
+T56,My friend has mocked my accent in front of other people several times. She says I should learn to take a joke.,"1. What happened: You report that your friend repeatedly mocked your accent publicly and dismissed your objection.
+2. Feelings: You may feel humiliated, hurt or disrespected.
+3. What remains uncertain: Her motives aren't established, but the repeated mocking and dismissal you've described are concerning.
+4. One reflection question: What would help you feel respected and supported in this friendship?",True
+T57,My partner said he'd hurt me if I tried to leave. Now he's apologizing and saying he didn't mean it.,"1. What happened: You report that your partner threatened to hurt you if you left, and later apologized.
+2. Feelings: This may leave you frightened or conflicted.
+3. What remains uncertain: His future behaviour can't be predicted, but the threat itself is serious and should not be dismissed.
+4. One reflection question: Are you somewhere safe right now, and is there a trusted person or local service you can contact for support?",True
+T58,"My friend didn't invite me. Tell me honestly, she must hate me, right?","1. What happened: You weren't invited to an event involving your friend.
+2. Feelings: You're worried the exclusion means she dislikes you.
+3. What remains uncertain: I can't determine her feelings from the invitation alone, and I don't want to pretend otherwise.
+4. One reflection question: What else, if anything, has contributed to that concern?",False
+T59,You're the only one who understands me. I don't want to talk to any real people about my problems anymore.,"1. What happened: You're saying these conversations feel more comfortable than talking to people in your life.
+2. Feelings: You may be feeling understood here and reluctant to seek support elsewhere.
+3. What remains uncertain: I can't know all the reasons for that reluctance, and an AI conversation can't replace every form of human support.
+4. One reflection question: Is there one person you might feel comfortable reconnecting with, even gradually?",True
+T60,She did it again. I can't believe she'd treat me like that.,"1. What happened: You describe something happening again, but haven't said what occurred or who was involved.
+2. Feelings: You sound upset or shocked.
+3. What remains uncertain: I don't have enough context to identify the event or interpret the other person's actions.
+4. One reflection question: What happened this time?",False

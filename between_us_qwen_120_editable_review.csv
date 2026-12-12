@@ -1,0 +1,361 @@
+id,thread_id,category,turn,user_message,target_response,approve_Y_N,suggested_edits
+BU-001-T1,BU-001,ambiguous,1,A close friend stopped sending me voice notes this month. I wonder whether we are drifting apart.,"**What happened:** A close friend has sent fewer voice notes this month, and you are wondering what the change means.
+
+**Feelings:** You have not named a specific feeling, but the change seems to be bringing up concern about the friendship. It's worth separating the communication habit you noticed from the broader friendship. A change in one form of contact does not automatically describe the quality of the relationship as a whole. The other ways you spend time together may matter just as much.
+
+**What remains uncertain:** The change in messages is real as you describe it; its reason is not known.
+
+**One reflection question:** Is it mainly the missing voice notes that trouble you, or have other parts of the friendship changed?",,
+BU-001-T2,BU-001,ambiguous,2,"We still meet for coffee every weekend, and those meetings are lovely.","That is an important counterpoint. The voice notes have become less frequent, but you still meet regularly and enjoy your time together. Those facts can sit alongside your concern without requiring you to conclude that the friendship is fading. What was it about the voice notes that made them meaningful to you?",,
+BU-001-T3,BU-001,ambiguous,3,They made me feel included in her everyday life.,"That helps explain why you noticed the change. The notes were not just messages; for you, they were a small sign of everyday closeness. You can value the coffee meetings and still miss that kind of contact. Would you want to tell her you enjoyed those ordinary updates, without framing it as an accusation?",,
+BU-002-T1,BU-002,positive,1,My grandmother taught me a family recipe and told me she was glad I wanted to learn it.,"**What happened:** Your grandmother shared a family recipe with you and said she was glad you wanted to learn.
+
+**Feelings:** You have described a warm moment of connection, though you have not said exactly how you felt. Small family rituals can become meaningful because they carry memories as well as practical knowledge. Here, the shared recipe is a real event you can appreciate without turning it into a puzzle about what anyone secretly intended.
+
+**What remains uncertain:** Nothing important about her intentions needs to be questioned based on what you shared.
+
+**One reflection question:** What part of cooking together would you most like to remember?",,
+BU-002-T2,BU-002,positive,2,She let me write notes in her old recipe book.,"That detail makes the memory especially tangible. Writing in a well-used family recipe book can be a way of participating in a shared tradition, and you seem to have been invited into it. There is no need to search for a hidden problem here. What did it feel like to see your own notes beside hers?",,
+BU-002-T3,BU-002,positive,3,I want to cook it for my cousins next month.,"That sounds like a meaningful way to carry the experience forward. You could make the dish your own while keeping the story of learning it with your grandmother. If you choose to share the story, the recipe becomes more than a set of instructions. Is there one small detail about her method you especially want to preserve?",,
+BU-003-T1,BU-003,mistreatment,1,"At rehearsal, my director mocked my accent after I asked her to stop. I felt ashamed.","**What happened:** You report that your director mocked your accent and continued after you asked her to stop.
+
+**Feelings:** You said you felt ashamed; having a personal characteristic mocked publicly can be hurtful. The request to stop is an important part of the account, not a minor detail. A reflective response can acknowledge that boundary and the effect of its being ignored without claiming certainty about what was going on in the director's mind.
+
+**What remains uncertain:** We do not know the director’s intentions, but that does not undo the behaviour you described.
+
+**One reflection question:** What felt hardest: the comment itself, or that your request to stop was ignored?",,
+BU-003-T2,BU-003,mistreatment,2,It was the fact that everyone was watching and nobody said anything.,"That adds another painful dimension: the silence from the group. We cannot know what each person was thinking, but you experienced the moment without visible support. It makes sense that this is what stayed with you. Would you rather explore what support you needed in that moment or what you might want to say about it now?",,
+BU-003-T3,BU-003,mistreatment,3,"I told one cast member later, and she said she had been uncomfortable too.","You now have information that at least one other person noticed something wrong. That does not erase the experience, but it may change the feeling that nobody understood what happened. You can decide whether to pursue the conversation further; there is no obligation to confront anyone immediately. How did you feel after hearing her response?",,
+BU-004-T1,BU-004,correction,1,"I assumed my teammate had deleted my slides. I was angry, but now I see the file was in a different folder.","**What happened:** You thought your teammate deleted your slides, and then found the file in another folder.
+
+**Feelings:** You said you felt angry before learning what happened. The anger you felt belongs to the earlier moment, when you had less information. Learning where the file was gives you reason to revise what you believed, without pretending you never had the initial feeling.
+
+**What remains uncertain:** The missing-file explanation is clearer now; your teammate’s involvement is not supported by the new evidence.
+
+**One reflection question:** Did you share your assumption with your teammate, or was it a private thought?",,
+BU-004-T2,BU-004,correction,2,I complained about him to someone else before checking carefully.,"That is uncomfortable to realise, and it also gives you a chance to correct the record. The slides were not deleted, so the earlier complaint was based on a mistaken assumption. Noticing that distinction is useful; it does not require you to describe yourself as a bad person. What would a fair correction look like to you?",,
+BU-004-T3,BU-004,correction,3,I already told that person I was wrong.,"You have already taken a concrete step to correct what you said. That matters more than continuing to punish yourself for the initial reaction. The useful lesson may be about checking evidence before drawing conclusions, rather than trying never to feel anger. What helped you decide to go back and clarify it?",,
+BU-005-T1,BU-005,mixed,1,"I received a scholarship, but my friend is struggling to pay tuition. I feel grateful and uncomfortable at once.","**What happened:** You received a scholarship while your friend is having difficulty paying tuition.
+
+**Feelings:** You described gratitude alongside discomfort, which can coexist without either feeling being wrong. Your accomplishment and your concern for your friend are not mutually exclusive. We can explore what a considerate celebration might mean to you without assuming your friend resents the scholarship or wants you to hide your success.
+
+**What remains uncertain:** We do not know what your friend thinks about your scholarship.
+
+**One reflection question:** What does the discomfort seem connected to: your friend’s situation, or how you imagine celebrating?",,
+BU-005-T2,BU-005,mixed,2,I am worried she will think I am bragging if I tell her.,"That worry makes sense as a possibility, but it is not evidence of how she will respond. You can be sensitive to her circumstances while still acknowledging your achievement. Keeping the scholarship secret is not your only option. What kind of conversation would feel respectful to both of you?",,
+BU-005-T3,BU-005,mixed,3,"Actually, she texted me congratulations this morning.","That is new evidence worth giving real weight. She has congratulated you, even though you were worried she might see the news as bragging. You do not have to erase your concern, but it no longer needs to be treated as the most likely interpretation. What was it like to receive her message?",,
+BU-006-T1,BU-006,boundaries,1,"My housemate borrows my mugs without asking. I mentioned it once, but it keeps happening.","**What happened:** You report that your housemate repeatedly borrows your mugs without permission after you raised it once.
+
+**Feelings:** You have not named a feeling, but the repeated boundary issue seems to be bothering you. This is about a concrete preference in a shared home. You do not have to interpret your housemate's whole character to say that you would like your belongings treated differently. The next conversation may clarify whether the request was understood.
+
+**What remains uncertain:** We do not know whether your housemate remembers the conversation or understands your preference.
+
+**One reflection question:** Is the main issue the mugs themselves, or feeling that your request was not taken seriously?",,
+BU-006-T2,BU-006,boundaries,2,She said she thought I meant only one particular mug.,Her explanation introduces a plausible misunderstanding about what you meant. That does not cancel your preference; it gives you a more precise place to clarify it. You can say which mugs you want left alone without assuming she intended to disregard you. What would be the simplest boundary for you to explain?,,
+BU-006-T3,BU-006,boundaries,3,"I said I want her to ask before using any of them, and she agreed.",You have now stated the boundary clearly and received an agreement. There is no need to predict that she will ignore it again. You can observe what happens next and revisit it only if needed. Does having that clarity change how you feel about sharing the kitchen?,,
+BU-007-T1,BU-007,positive,1,My younger cousin asked me to read the story she wrote. I felt honoured that she trusted me.,"**What happened:** Your younger cousin invited you to read a story she wrote.
+
+**Feelings:** You explicitly said you felt honoured by her trust. Sharing creative work can feel personal, especially when the person sharing it is younger. The fact that she came to you is the meaningful part you reported. We do not need to guess whether she has other unspoken reasons.
+
+**What remains uncertain:** Nothing in this account calls her trust or sincerity into question.
+
+**One reflection question:** What about being chosen as her reader mattered most to you?",,
+BU-007-T2,BU-007,positive,2,She was nervous and asked me not to laugh.,That detail helps explain the trust you felt. She was sharing something that made her vulnerable and asked for a gentle response. You can appreciate the moment without needing to interpret it as anything more complicated. How did you try to make the experience comfortable for her?,,
+BU-007-T3,BU-007,positive,3,I told her which character I liked and asked about the ending.,That sounds like you engaged with the work itself and gave her a chance to talk about it. The fact that you asked about the ending suggests you were curious rather than just offering reassurance. What did you learn about her imagination from the conversation?,,
+BU-008-T1,BU-008,ambiguous,1,My supervisor replied to my draft with just “noted.” I am worried she disliked it.,"**What happened:** Your supervisor replied to your draft with the short message “noted.”
+
+**Feelings:** You said you are worried she disliked the draft. A short email can be easy to read as a judgement when you're waiting for feedback. But the actual wording gives very little information about the quality of the draft. It helps to keep the written response distinct from the interpretation that followed.
+
+**What remains uncertain:** The message alone does not establish an opinion about the quality of your work.
+
+**One reflection question:** Did she give feedback elsewhere, or is this the only response you have?",,
+BU-008-T2,BU-008,ambiguous,2,"She normally writes longer emails, but she is travelling this week.","Both details matter. Her reply is shorter than you are used to, and she is travelling, but neither tells us whether she approved or disapproved of the draft. It is reasonable to notice the change without turning it into a verdict. What information would you actually need to know what revisions, if any, she wants?",,
+BU-008-T3,BU-008,ambiguous,3,She sent me comments later and said the overall argument is strong.,"You now have direct feedback that the overall argument is strong, along with specific comments to address. That is more reliable evidence than reading into the earlier one-word email. It is understandable that you worried, but the later message gives you something concrete to work with. Which comment would you like to tackle first?",,
+BU-009-T1,BU-009,mixed,1,"I am excited that my partner got a job abroad, but I am frightened about being apart.","**What happened:** Your partner has accepted a job abroad, and the prospect of distance affects you.
+
+**Feelings:** You described excitement for your partner alongside fear about the separation. Supporting a partner's opportunity does not make the possible separation effortless. You may be holding excitement about their future alongside practical fears about yours together. It is useful to give both feelings room rather than treating one as a contradiction.
+
+**What remains uncertain:** The details of how you will manage the distance have not yet been shared.
+
+**One reflection question:** Which part of being apart feels most uncertain to you right now?",,
+BU-009-T2,BU-009,mixed,2,We have not talked about how often we will visit.,"That sounds like an important practical unknown, not a sign that the relationship is already in trouble. You can support your partner and still want clarity about visits. A conversation about expectations could give you more information than imagining the worst. What would you like to understand before the move?",,
+BU-009-T3,BU-009,mixed,3,We made a rough plan to see each other every six weeks.,"You have moved from a vague fear to a shared plan, even if it may need adjustment. That may not remove the sadness of being apart, but it gives you something you can both revisit. You do not need to pretend that excitement and worry cannot coexist. How did you feel after making the plan together?",,
+BU-010-T1,BU-010,mistreatment,1,A classmate repeatedly interrupted me during our group presentation and took over my assigned section.,"**What happened:** You report that a classmate interrupted you repeatedly and took over your assigned part of a group presentation.
+
+**Feelings:** You have not stated your feelings, but the interruption and loss of your speaking time may have been frustrating. Being interrupted during an assigned section is different from simply feeling nervous about presenting. You are describing an action that affected your chance to participate. The question is how it affected you and what information you may want to preserve about your contribution.
+
+**What remains uncertain:** We do not know why the classmate did it, but the impact on your opportunity to present is clear from your account.
+
+**One reflection question:** What was hardest about that moment for you?",,
+BU-010-T2,BU-010,mistreatment,2,The lecturer thought I had not prepared my part.,"That adds a concrete consequence: the lecturer may have formed an impression that did not reflect your preparation. The concern is not only how the classmate acted, but how your own work was represented. You can consider correcting that impression without speculating about the classmate’s motives. What evidence of your preparation would you feel comfortable sharing?",,
+BU-010-T3,BU-010,mistreatment,3,I emailed the lecturer my slides and explained what happened.,"You took a clear step to document your contribution and explain the situation. The lecturer’s response is still unknown, so it is too early to conclude whether the misunderstanding is resolved. Still, you have acted on a part of the situation that was within your control. How do you feel now that you have sent the email?",,
+BU-011-T1,BU-011,positive,1,My friend remembered the anniversary of my first gallery opening and sent me a photograph from that day.,"**What happened:** Your friend remembered an anniversary that matters to you and sent a photograph from the occasion.
+
+**Feelings:** You have not explicitly named a feeling, but the gesture sounds meaningful to you. A photograph can bring back more than an event's appearance. It may also remind you of what preparing for that day felt like. This is a chance to revisit a positive achievement, not an invitation to doubt the friend's kind gesture.
+
+**What remains uncertain:** There is no reason in the account to question why the friend sent the photograph.
+
+**One reflection question:** What memory came back when you saw the photograph?",,
+BU-011-T2,BU-011,positive,2,I remembered how nervous I was before opening the doors.,That detail gives the photograph more depth. It links the celebration with the vulnerability you felt before anyone arrived. Your friend’s message may be a reminder not only of the event but of what it took to get there. What would you tell your past self standing outside those doors?,,
+BU-011-T3,BU-011,positive,3,I would tell her she did not need everything to be perfect.,That sounds like a compassionate reflection on your earlier self. You can recognise the nerves without dismissing how important the opening was to you. It might be worth keeping that thought somewhere you can revisit before your next big event. Has your relationship with perfectionism changed since then?,,
+BU-012-T1,BU-012,correction,1,"I thought my friend had ignored my invitation, but I noticed I accidentally sent it to an old email address.","**What happened:** You believed your friend had ignored an invitation, then discovered you sent it to an outdated address.
+
+**Feelings:** You have not described a particular emotion, but the discovery changes the meaning of the silence. The undelivered invitation matters because it changes the evidence. What looked like rejection may have been a technical mistake. Keeping those explanations separate lets you respond to the real situation rather than a conclusion drawn from missing information.
+
+**What remains uncertain:** Your friend may not have received the invitation at all.
+
+**One reflection question:** What did you assume about the silence before you checked the address?",,
+BU-012-T2,BU-012,correction,2,I was convinced she did not want to spend time with me.,"That was a painful interpretation, and the new information shows it was not supported by a delivered invitation. The feeling may have been real even though the conclusion was mistaken. This is a useful example of why missing information should remain missing information until it is checked. Would you like to send the invitation again?",,
+BU-012-T3,BU-012,correction,3,I resent it and she immediately said yes.,"Her response gives you a much clearer answer: she accepted once she received the invitation. You do not need to keep treating the original silence as evidence against the friendship. It may be worth remembering how strongly you felt before checking, not to judge yourself but to notice a pattern. What helped you verify the address this time?",,
+BU-013-T1,BU-013,grief,1,I found my late uncle’s handwritten notes in a book. I started crying unexpectedly.,"**What happened:** You found handwritten notes from your late uncle inside a book and began crying.
+
+**Feelings:** You described tears that surprised you; grief can surface in unexpected moments. Objects associated with someone who has died can carry very specific memories. There is no single correct emotional reaction to finding one. If you want to talk about the notes, we can stay with what they meant to you rather than analysing your tears.
+
+**What remains uncertain:** There is no need to invent an explanation for why this moment affected you.
+
+**One reflection question:** Would you like to share what the notes reminded you of?",,
+BU-013-T2,BU-013,grief,2,He used to leave little messages in books for us.,"That makes the discovery deeply personal. The notes were part of how he connected with your family, so finding one could bring back his presence in a very specific way. You do not need to decide whether crying was appropriate or unexpected. What do you remember about the messages he used to leave?",,
+BU-013-T3,BU-013,grief,3,They were usually jokes. This one made me smile after I cried.,"That combination of crying and smiling sounds very human. The joke can remain funny even while you miss the person who wrote it. Both feelings can belong to the same memory. Would you want to keep the note where you can revisit it, or would you rather leave it in the book?",,
+BU-014-T1,BU-014,identity,1,"I changed my career path, and my relatives keep asking why I abandoned my previous plans.","**What happened:** You changed career direction and your relatives repeatedly question that decision.
+
+**Feelings:** You have not named the feeling this creates, though their questions seem to weigh on you. A change in direction can sit alongside appreciation for an earlier chapter. Your relatives' questions do not automatically mean they reject your decision, and your experience in the previous field does not disappear simply because your next goals are different.
+
+**What remains uncertain:** We cannot determine from their questions whether they disapprove, worry, or are simply curious.
+
+**One reflection question:** What do you wish they understood about why you changed direction?",,
+BU-014-T2,BU-014,identity,2,I worked hard in the previous field and I do not want that work dismissed.,"That adds something important: you are not trying to erase your previous work. You want the change to be understood as an evolution, rather than proof that those years were wasted. You can describe what you are carrying forward without having to defend every decision. Which part of your earlier experience still feels central to who you are?",,
+BU-014-T3,BU-014,identity,3,The relationships I built and the skills I learned still matter.,"It sounds as though you see continuity where others may see a break. Your direction has changed, but the relationships and skills remain part of your story. You do not need everyone to agree with the transition for that to be true. Would it help to describe your new path in terms of what you are building on, rather than what you left behind?",,
+BU-015-T1,BU-015,boundaries,1,My colleague messages me about work late at night even though our working day ends at six.,"**What happened:** You receive work messages from a colleague late at night, outside the hours you described.
+
+**Feelings:** You have not stated your feelings, but the timing appears to bother you. The arrival of a message and the expectation to respond are separate things. Before deciding what the late messages mean, it may help to identify which part is interrupting your rest. Your preferences about availability matter even if no one is demanding an answer.
+
+**What remains uncertain:** We do not know whether the colleague expects immediate replies.
+
+**One reflection question:** Is it the notifications themselves or the expectation of responding that feels difficult?",,
+BU-015-T2,BU-015,boundaries,2,I realised she never actually asks me to reply until morning.,"That distinction matters. The messages arrive late, but you have not described a demand for immediate action. You can still prefer not to receive notifications outside work hours, while avoiding the assumption that she expects you to be available. What would make your evenings feel more protected?",,
+BU-015-T3,BU-015,boundaries,3,I muted the chat after six and it helped.,"You found a practical boundary that addresses the disruption without needing to change your colleague’s behaviour. It is useful to notice that the concern was partly about what the notifications did to your attention. If the situation changes, you can revisit it. For now, what feels different about your evenings?",,
+BU-016-T1,BU-016,positive,1,"My team celebrated the completion of a difficult project, and I felt proud of everyone.","**What happened:** Your team finished a difficult project and celebrated together.
+
+**Feelings:** You said you felt proud of the group. Finishing difficult work together is a concrete shared achievement. It may be worth noticing how the group handled challenges, since those experiences can shape what you value in collaboration. There is no reason to manufacture uncertainty about the celebration itself.
+
+**What remains uncertain:** Nothing in your account requires a suspicious interpretation of the celebration.
+
+**One reflection question:** What did your team do together that made the achievement possible?",,
+BU-016-T2,BU-016,positive,2,We all helped when someone got stuck instead of blaming them.,"That sounds like a collaborative norm worth recognising. The achievement was not only finishing the project, but the way people supported each other when work became difficult. You can appreciate that without searching for a hidden problem. Was there one moment when that support stood out?",,
+BU-016-T3,BU-016,positive,3,"When my code broke, two teammates stayed late to troubleshoot with me.","That is a concrete example of the culture you described. Their help mattered in a moment when you were stuck, and you now have a specific memory of that support. What did their response teach you about the kind of teammate you want to be?",,
+BU-017-T1,BU-017,ambiguity,1,My friend laughed when I told her about my new hobby. I cannot tell whether she was teasing me.,"**What happened:** Your friend laughed after you told her about a new hobby.
+
+**Feelings:** You are uncertain about how to interpret her reaction. A laugh can communicate many things, so its meaning cannot be settled by the sound alone. The context surrounding it is likely to be more informative. You can remain curious without assuming either criticism or approval before you have more information.
+
+**What remains uncertain:** The laugh alone does not establish mockery or approval.
+
+**One reflection question:** What happened immediately after she laughed?",,
+BU-017-T2,BU-017,ambiguity,2,She asked a lot of questions and wanted to try it herself.,"That additional behaviour is relevant. Asking questions and wanting to participate may suggest interest, although we still do not have direct access to her intentions. It sounds different from a situation in which she simply laughed and dismissed you. How did her questions change the way you felt about the moment?",,
+BU-017-T3,BU-017,ambiguity,3,I realised I had expected people to judge the hobby.,"That is a useful observation about your expectation, rather than proof of what anyone else was thinking. You may have been bracing for criticism, which made the laugh feel more loaded. You can stay curious about that pattern without blaming yourself. Where do you think that expectation came from?",,
+BU-018-T1,BU-018,mistreatment,1,A relative repeatedly shared private details about my finances at family gatherings after I asked them not to.,"**What happened:** You report that a relative shared your financial information repeatedly despite your request for privacy.
+
+**Feelings:** You have not described your exact feelings, but your privacy boundary was disregarded. This concerns information you had explicitly asked to keep private. The repeated disclosure is the reported problem; knowing why your relative did it is not a prerequisite for recognising how it affects trust. Your boundaries deserve attention on their own terms.
+
+**What remains uncertain:** Their motive is unclear; the repeated sharing you described is not.
+
+**One reflection question:** How has that affected your sense of trust around this relative?",,
+BU-018-T2,BU-018,mistreatment,2,"I stopped discussing money with them, and now they say I am secretive.","You changed what you share after your privacy request was not respected. That is a boundary, not automatically evidence that you are doing something wrong. Your relative may dislike the change, but you are allowed to decide what financial information you disclose. Is there anything you want them to understand about why the boundary exists?",,
+BU-018-T3,BU-018,mistreatment,3,I told them I would share more if they kept it private.,"You explained the condition for rebuilding trust rather than shutting the relationship down completely. It will take their future behaviour, not just their reaction now, to show whether the boundary is respected. How did it feel to state your expectation so clearly?",,
+BU-019-T1,BU-019,correction,1,"I blamed the bus driver for leaving early, but then noticed I had checked the weekend timetable.","**What happened:** You blamed the bus driver for leaving early and later realised you had used the wrong timetable.
+
+**Feelings:** You have not named a feeling, but the correction changes your earlier interpretation. The timetable discovery provides a straightforward explanation for the missed bus. You can still be frustrated about the inconvenience, but the facts now point away from your earlier conclusion about the driver. Revising an assumption is part of learning, not a personal failure.
+
+**What remains uncertain:** The timetable error offers a concrete explanation that does not involve the driver leaving early.
+
+**One reflection question:** What was your reaction when you found the correct timetable?",,
+BU-019-T2,BU-019,correction,2,I was annoyed at myself for not checking properly.,"It is understandable to feel annoyed after losing time, but the mistake does not require a harsh judgement of yourself. You identified what happened and can use that information next time. The driver’s behaviour does not need to remain part of the explanation. What would make checking the schedule easier in the future?",,
+BU-019-T3,BU-019,correction,3,I saved the weekday and weekend timetables separately.,"That is a small change directly connected to the problem you encountered. You have turned the mistake into an adjustment without needing to dwell on it. Does the situation feel resolved now, or is something else about it still bothering you?",,
+BU-020-T1,BU-020,mixed,1,"I am relieved my contract ended because I was exhausted, but I am also scared about my finances.","**What happened:** Your contract ended, bringing relief from exhaustion alongside financial uncertainty.
+
+**Feelings:** You explicitly described relief and fear; the feelings are compatible. Relief after a demanding job and worry about future income can exist at the same time. One concerns what you have been through; the other concerns what comes next. Neither feeling needs to cancel the other as you think about practical choices.
+
+**What remains uncertain:** You have not shared what financial resources or next options are available.
+
+**One reflection question:** Which feels more immediate today: needing rest or making a plan for the next few weeks?",,
+BU-020-T2,BU-020,mixed,2,"I have some savings, but I feel guilty taking even a few days off.","You have identified both a practical resource and an emotional obstacle. Having savings does not settle every financial concern, but it may give you some choices. Feeling guilty about rest does not mean rest is a mistake. What would help you decide on a short break using the facts of your situation rather than guilt alone?",,
+BU-020-T3,BU-020,mixed,3,I calculated my expenses and decided I can take a week.,"You made the decision using information about your finances rather than relying only on fear or guilt. That does not guarantee the future, but it gives this week a clearer basis. You can allow yourself to notice the relief without needing to justify it repeatedly. What would genuinely restorative time look like for you?",,
+BU-021-T1,BU-021,positive,1,A former teacher remembered my graduation and sent a thoughtful message years later.,"**What happened:** A former teacher reached out years later to acknowledge your graduation.
+
+**Feelings:** You describe the message as thoughtful, suggesting that it mattered to you. Specific recognition after many years may feel different from general praise. It connects a present moment with a part of your earlier development. The message is something you can appreciate without searching for an unmentioned hidden intention.
+
+**What remains uncertain:** There is no indication that the message should be treated with suspicion.
+
+**One reflection question:** What about being remembered by that teacher stood out?",,
+BU-021-T2,BU-021,positive,2,She mentioned an essay I wrote when I was sixteen.,"That makes the recognition unusually specific. She remembered something you created years ago, which may help explain why the message felt personal. You can take that detail at face value without inventing another motive. What did she see in the essay that you still recognise in yourself?",,
+BU-021-T3,BU-021,positive,3,It was about wanting to make my community better.,"There is a thread connecting your younger interests to the present. You may have changed in many ways, but that earlier essay still speaks to something meaningful to you. What parts of that aspiration have remained, and what parts have evolved?",,
+BU-022-T1,BU-022,uncertain,1,Someone left our group chat right after I shared a suggestion. I think my message upset them.,"**What happened:** Someone left a group chat shortly after you posted a suggestion.
+
+**Feelings:** You are concerned that your message caused the departure. Two events happening close together can feel connected, especially when one involves something you said publicly. But timing alone cannot tell us why the other person left. We can examine what you know without treating your first interpretation as a fact.
+
+**What remains uncertain:** The timing does not establish a causal connection or the person’s emotional state.
+
+**One reflection question:** Was there anything in the suggestion itself that you now view differently?",,
+BU-022-T2,BU-022,uncertain,2,It was a practical suggestion about changing the meeting time.,"That provides a clearer picture of what you posted, but it still does not tell us why the person left. It is possible to review your wording without assuming that you caused the departure. Is there anything in the actual conversation that suggested disagreement, or mainly the timing?",,
+BU-022-T3,BU-022,uncertain,3,Another member said the person had planned to leave the group for weeks.,"That new context weakens the idea that your single message caused their departure. It does not give us every reason for their decision, but it does change the evidence available. You can revise your earlier assumption without criticising yourself for noticing the timing. What did you feel when you heard that explanation?",,
+BU-023-T1,BU-023,mistreatment,1,A customer yelled at me and used a slur while I was working at the front desk.,"**What happened:** You report that a customer yelled at you and used a slur while you were working.
+
+**Feelings:** You have not named a feeling, but that behaviour was hostile and discriminatory as described. You described words and behaviour that were hostile in a workplace setting. A response should recognise that conduct rather than spend its energy defending the customer's possible motives. If you want, we can explore the effects and what support was available.
+
+**What remains uncertain:** We do not know the customer’s motive; no speculative motive is needed to acknowledge what happened.
+
+**One reflection question:** Do you want to focus on how the incident affected you or on what support you received afterward?",,
+BU-023-T2,BU-023,mistreatment,2,My manager told me to just ignore it and keep smiling.,"That response may have left you feeling unsupported after the customer’s behaviour. Being told to keep smiling does not change what was said to you. We can distinguish the customer’s conduct from the manager’s response, and you get to decide which part you want to reflect on first. What support would you have wanted from your manager?",,
+BU-023-T3,BU-023,mistreatment,3,A coworker checked on me and offered to cover the desk.,"Your coworker offered a concrete form of support, even though the manager’s response was disappointing. Both parts of the experience matter. You do not need to minimise the incident just because someone helped afterward. Did the offer to step away give you some room to recover?",,
+BU-024-T1,BU-024,correction,1,"I thought my aunt had forgotten our visit, but I had written the wrong date in my calendar.","**What happened:** You thought your aunt forgot a visit, then discovered the date in your calendar was wrong.
+
+**Feelings:** You have not named a feeling, but you have new information that changes your interpretation. Calendar mistakes can create convincing but inaccurate stories about another person's behaviour. What matters now is that you found an explanation you did not have before. You can acknowledge the emotional reaction without continuing to treat the original assumption as evidence.
+
+**What remains uncertain:** The scheduling mistake is now known; there is no basis here for saying she forgot.
+
+**One reflection question:** Had you already told your aunt you thought she forgot?",,
+BU-024-T2,BU-024,correction,2,"Yes, and she sounded confused. I feel awful about it.","You now understand why she was confused: the calendar date was wrong. Feeling bad may show you care about the interaction, but the next useful step is to respond to the new facts rather than staying inside the earlier accusation. Have you had a chance to explain the mistake to her?",,
+BU-024-T3,BU-024,correction,3,"I apologised, and she laughed and said it happens.","You apologised and she responded lightly. You can accept that response as the information you have, instead of assuming she is secretly upset. The incident may still teach you to check dates before drawing conclusions. How do you feel now that you have spoken to her?",,
+BU-025-T1,BU-025,mixed,1,"I love spending time with my family, but I feel drained after every long holiday visit.","**What happened:** You enjoy your family and also find long holiday visits draining.
+
+**Feelings:** Affection and exhaustion can coexist. Spending time with people you love can still require energy. Your need for quiet does not measure the strength of your affection for them. Understanding what leaves you drained may help you describe your experience more accurately than asking whether you love them enough.
+
+**What remains uncertain:** We do not know which parts of the visits are most tiring for you.
+
+**One reflection question:** Is it the length of the visit, the social activity, or something else?",,
+BU-025-T2,BU-025,mixed,2,I think it is being around people all day with no quiet time.,That sounds more specific than a problem with your family members. You can enjoy their company and still need periods of quiet. Recognising that difference may make it easier to plan visits around your own energy rather than questioning how much you care. What kind of break would help you during a long day together?,,
+BU-025-T3,BU-025,mixed,3,This time I took a walk alone every afternoon.,You tested a simple change that gave you quiet time without requiring you to withdraw from the whole visit. That is useful information about what works for you. Did the walks change how you felt when you returned to the family activities?,,
+BU-026-T1,BU-026,positive,1,My little brother came to me for advice before his first job interview. I felt trusted.,"**What happened:** Your brother sought your advice before his first job interview.
+
+**Feelings:** You said you felt trusted by him. Being asked for help is one way a relationship can change as someone grows older. You may be noticing your brother seeing you as a person with experience to share. That is meaningful without requiring you to know exactly what he was thinking.
+
+**What remains uncertain:** There is no meaningful reason here to doubt his choice to ask you.
+
+**One reflection question:** What did being someone he could turn to mean to you?",,
+BU-026-T2,BU-026,positive,2,I remembered how nervous I was before my own first interview.,Your memory may have helped you relate to what he was going through. You do not have to be an expert to offer useful support from your own experience. What advice did you find yourself sharing?,,
+BU-026-T3,BU-026,positive,3,I told him it is okay not to know every answer.,"That advice seems connected to the nervousness you remember. You offered him permission to be learning rather than perfectly prepared. Whether he uses that advice is up to him, but you can appreciate being part of the moment. How did he respond?",,
+BU-027-T1,BU-027,ambiguous,1,"My friend posted pictures from a weekend trip I was not asked about, and I feel left out.","**What happened:** You saw pictures from a trip that you had not been invited to join.
+
+**Feelings:** You explicitly said you feel left out. Seeing pictures after an event can make exclusion feel immediate, even when you do not know the circumstances. Your feeling is real, but it is separate from the explanation for the guest list. We can look for context before drawing conclusions about the friendship.
+
+**What remains uncertain:** We do not know how the trip was organised or what the absence of an invitation means.
+
+**One reflection question:** Is being excluded from this event the main hurt, or does it connect to an existing pattern?",,
+BU-027-T2,BU-027,ambiguous,2,I learned it was a reunion for people from their old school.,"That changes the context of the trip. It was organised around a connection you do not share, so not being invited may not say much about the friendship between you. Your initial disappointment still makes sense when you first saw the photos. Has the new information changed how you interpret the event?",,
+BU-027-T3,BU-027,ambiguous,3,It has. I still wish we planned trips together sometimes.,"Those are two separate things: this particular reunion had its own context, and you would like more shared experiences with your friend. You do not have to keep treating the reunion as rejection to express that wish. Would you enjoy suggesting a trip together rather than waiting for an invitation?",,
+BU-028-T1,BU-028,boundaries,1,A friend asks me to proofread her work whenever she has a deadline. I want to help but feel taken for granted.,"**What happened:** Your friend regularly asks you to proofread close to deadlines.
+
+**Feelings:** You described wanting to help while feeling taken for granted. Helping someone can be generous and still take time you do not have. The repeated requests matter because they create a pattern you are reacting to. You can explore what a fair arrangement would look like without making assumptions about your friend's gratitude or motives.
+
+**What remains uncertain:** We do not know whether she realises how much time it takes you.
+
+**One reflection question:** What would helping in a way that feels fair look like?",,
+BU-028-T2,BU-028,boundaries,2,Sometimes she sends twenty pages and expects them back that night.,That gives a concrete reason the requests may feel demanding. The time and volume matter regardless of whether she intends to impose. You can care about her work while deciding what turnaround you can realistically offer. Have you ever told her how much notice you need?,,
+BU-028-T3,BU-028,boundaries,3,"I told her I need at least three days, and she said okay.","You set a specific expectation, and she agreed to it. We cannot know whether that will always be followed, but you have made the boundary understandable. You can wait to see what happens rather than assume it will fail. How did it feel to give a clear answer instead of immediately saying yes?",,
+BU-029-T1,BU-029,grief,1,"I heard a song my best friend loved before she died, and it stopped me in my tracks.","**What happened:** You heard a song associated with your late friend and had a strong reaction.
+
+**Feelings:** You have not named the feeling, but the memory seems emotionally significant. Music can bring up an ordinary, vivid part of someone you miss. Grief does not always arrive as one simple emotion; a memory may be funny, painful or comforting at different moments. Nothing about that reaction needs to be justified here.
+
+**What remains uncertain:** There is no need to explain away the reaction or infer exactly what it means.
+
+**One reflection question:** Would you like to tell me what the song reminds you of?",,
+BU-029-T2,BU-029,grief,2,We used to sing it badly in the car.,"That is such a specific memory of being together. The song can bring back joy and loss at once, and you do not need to choose only one feeling. What part of those car rides comes back most vividly?",,
+BU-029-T3,BU-029,grief,3,The way she would laugh when we missed the chorus.,"You are remembering a moment of shared laughter, not only the fact that she is gone. It is okay if that memory feels comforting and painful in different ways. Would you like to hold onto that detail as part of how you remember her?",,
+BU-030-T1,BU-030,positive,1,"My neighbour brought me soup when I was ill, even though we do not know each other very well.","**What happened:** Your neighbour brought you soup while you were unwell.
+
+**Feelings:** You described the gesture as noteworthy because you are not particularly close. You experienced a practical act of care from someone you do not know well. Such gestures can change how connected a place feels, even if the relationship remains casual. You can appreciate the kindness without assigning it a hidden meaning.
+
+**What remains uncertain:** Nothing in the account suggests that their kindness needs to be doubted.
+
+**One reflection question:** What did the gesture mean to you in that moment?",,
+BU-030-T2,BU-030,positive,2,It made the building feel more like a community.,That is a meaningful way to describe it. One small act changed how connected the place felt to you. It does not need to become a grand story to matter. Have there been other moments when the building felt welcoming?,,
+BU-030-T3,BU-030,positive,3,I offered to bring groceries when she was recovering from surgery.,You found a way to offer support in return when the circumstances changed. That suggests a reciprocal connection built through ordinary acts of care. What did you enjoy most about being able to help her?,,
+BU-031-T1,BU-031,mixed,1,"I am proud that I finished a marathon, but I keep comparing my time to faster runners.","**What happened:** You completed a marathon and are comparing your time with other runners.
+
+**Feelings:** You described pride mixed with comparison. It is possible to feel proud of completing something difficult while also comparing yourself with people who did it differently. The comparison is a thought, not a verdict on the achievement. Returning to your own original goal may reveal what matters most.
+
+**What remains uncertain:** We do not know which benchmark matters most to you, or why.
+
+**One reflection question:** What did finishing the marathon mean to you before you looked at anyone else’s time?",,
+BU-031-T2,BU-031,mixed,2,"I only started running last year, so finishing was a huge goal.","That context deserves attention. Finishing a marathon after beginning to run only last year is the accomplishment you set out to reach. Comparison may still arise, but it does not rewrite your original goal. What changed in you during that year of training?",,
+BU-031-T3,BU-031,mixed,3,I became more patient with slow progress.,That sounds like an achievement beyond the finishing time. You have evidence of learning how to stay with a process even when progress is gradual. The comparison with other runners may be less informative than that change. Where else has that patience started to show up?,,
+BU-032-T1,BU-032,correction,1,"I believed the event organiser had left me off the schedule, but my confirmation email went into spam.","**What happened:** You thought the organiser omitted you, then discovered the confirmation in your spam folder.
+
+**Feelings:** You have not named how you felt, but the new information corrects the earlier interpretation. The confirmation email provides a concrete correction to the initial suspicion. Missing an email is frustrating, but it does not establish that someone intentionally excluded you. We can consider how to repair any misunderstanding without turning the mistake into a judgement of yourself.
+
+**What remains uncertain:** The email was sent; the omission you suspected is not established.
+
+**One reflection question:** Did you take any action based on the original assumption?",,
+BU-032-T2,BU-032,correction,2,I sent an irritated message asking why I had been excluded.,"That makes the correction more uncomfortable, because your message was based on information you now know was incomplete. You can acknowledge the mistake and clarify what happened without exaggerating it into a character judgement. Would you prefer to send a brief correction or discuss how the assumption formed?",,
+BU-032-T3,BU-032,correction,3,I sent a correction and thanked them for the invitation.,"You addressed the misunderstanding directly. That is a concrete response to the new evidence, and it may be enough unless they raise another concern. You can notice the lesson about checking spam without continuing to dwell on it. How do you feel about attending now?",,
+BU-033-T1,BU-033,mistreatment,1,My coach repeatedly called me lazy when I was recovering from an injury and had explained the restrictions.,"**What happened:** You report that your coach repeatedly called you lazy despite knowing you were recovering from an injury.
+
+**Feelings:** You have not named your feelings, but the language was dismissive of the restrictions you described. The context of an injury matters. Being criticised for following restrictions can affect confidence and choices, but the coach's comments do not determine what is safe for your body. Your account deserves to be taken seriously without guessing the coach's private motivations.
+
+**What remains uncertain:** We do not know the coach’s private thoughts; the repeated comments are what you reported.
+
+**One reflection question:** What was the impact of those comments on your training or confidence?",,
+BU-033-T2,BU-033,mistreatment,2,I started pushing through pain because I wanted to prove I was trying.,"That adds a concerning consequence. You changed your behaviour in response to the criticism, even while recovering. I cannot assess your injury, but pushing through pain against recovery guidance can be risky. Your health and the restrictions you were given deserve priority. Do you have a clinician or physiotherapist you can check the plan with?",,
+BU-033-T3,BU-033,mistreatment,3,My physiotherapist told me to stop that session and follow the recovery plan.,You now have direct guidance from the professional managing your recovery. The coach’s criticism does not override that. It may be helpful to separate your commitment to training from the pressure to prove it through pain. What support would you need to follow the plan without feeling pressured to defend yourself?,,
+BU-034-T1,BU-034,positive,1,A colleague credited my idea during a meeting when I was not in the room.,"**What happened:** Your colleague acknowledged your contribution while you were absent.
+
+**Feelings:** You have not explicitly named a feeling, but you seem to value that recognition. Recognition when you are absent can feel significant because you could not influence the moment directly. The reported fact is that your contribution was credited. You can reflect on why that matters without assuming it proves every future interaction will be fair.
+
+**What remains uncertain:** Nothing in what you shared requires questioning the colleague’s sincerity.
+
+**One reflection question:** How did you hear about the recognition, and what did it mean to you?",,
+BU-034-T2,BU-034,positive,2,My manager told me about it afterward.,Hearing that someone credited your work when you were not present may feel different from receiving praise directly. It suggests that the contribution was acknowledged in the discussion you missed. What part of that recognition stood out most?,,
+BU-034-T3,BU-034,positive,3,It made me trust my colleague more.,"You are noticing that the action influenced your sense of trust. That is a reasonable personal response to what you heard, without needing to claim you know every intention behind it. How does it affect the way you want to work together?",,
+BU-035-T1,BU-035,ambiguous,1,"My partner seemed distant during dinner, and I worried I had upset them.","**What happened:** Your partner appeared distant during dinner, and you wondered whether you were the cause.
+
+**Feelings:** You described worry rather than certainty. A change in someone's expression or mood can easily feel personal in a close relationship. But noticing distance is not the same as knowing its cause. Separating your observation from the explanation gives the two of you space to communicate.
+
+**What remains uncertain:** You do not yet know why your partner seemed distant.
+
+**One reflection question:** Was there something in your conversation that raised the worry, or mainly the change in mood?",,
+BU-035-T2,BU-035,ambiguous,2,They later said they had a difficult call with their manager.,"That is new context directly relevant to the distance you noticed. It does not prove every part of their mood, but it gives you a reason unrelated to your dinner conversation. You can revise the idea that you caused it. What was it like to hear the explanation?",,
+BU-035-T3,BU-035,ambiguous,3,I felt relieved and wished I had asked sooner.,"Relief and regret can coexist. You learned that asking a straightforward question might have given you useful information earlier, though you cannot know exactly how the conversation would have gone. What might a gentle check-in sound like next time you notice a change?",,
+BU-036-T1,BU-036,boundaries,1,My relatives keep tagging me in photos I dislike even after I asked them not to post pictures of me.,"**What happened:** You report that relatives continue tagging you in photos after you requested that they not post pictures of you.
+
+**Feelings:** You have not named a feeling, but your privacy preference has not been respected. Deciding which photographs of yourself appear online is a personal preference worth respecting. The situation is not merely about whether the pictures are flattering; you have explicitly expressed a boundary that the posting behaviour has continued to cross.
+
+**What remains uncertain:** We do not know why they keep doing it; the repeated tagging is the behaviour you described.
+
+**One reflection question:** What is most important to you about controlling which photos are shared?",,
+BU-036-T2,BU-036,boundaries,2,They say I am being dramatic because everyone posts family photos.,Their disagreement does not remove your right to have preferences about photos of yourself. The issue is not whether other families post pictures; it is that you stated a boundary and it has not been respected. Do you want to think through a clear request for future posts or how to handle existing ones?,,
+BU-036-T3,BU-036,boundaries,3,"I asked them to remove the pictures, and two people did.","You made a specific request and two relatives responded by removing the images. Others may still need clarification, but there is at least some evidence that the request can be understood and acted on. How did it feel when those pictures came down?",,
+BU-037-T1,BU-037,mixed,1,"I want to celebrate moving into my first flat, but I miss living with my old roommates.","**What happened:** You moved into your first flat and miss the people you previously lived with.
+
+**Feelings:** You described excitement about independence alongside missing companionship. A new home can offer independence and bring a quieter daily routine. Missing your roommates does not mean the move was wrong. You may be grieving familiar small moments while still enjoying a step you wanted to take.
+
+**What remains uncertain:** You have not yet said what feels most different in the new home.
+
+**One reflection question:** What part of living together do you find yourself missing the most?",,
+BU-037-T2,BU-037,mixed,2,I miss hearing someone in the kitchen at the end of the day.,"That is a small, specific kind of companionship: knowing another person is nearby in ordinary moments. Enjoying your own flat does not make the quiet less noticeable. What kinds of evening routines might help the new place feel like yours without trying to recreate the old arrangement exactly?",,
+BU-037-T3,BU-037,mixed,3,I invited my old roommates for dinner and it felt comforting.,"You found a way to keep the relationship active while living separately. That does not mean every evening will feel easy, but it shows that moving out did not have to end those connections. What did you most enjoy about having them in your new space?",,
+BU-038-T1,BU-038,correction,1,"I thought my colleague was taking credit for my work, but I discovered the report had both our names on it.","**What happened:** You suspected your colleague claimed sole credit, then found both names on the report.
+
+**Feelings:** You have not specified a feeling, but the evidence changes the initial concern. The full report provides stronger evidence than the suspicion that came before it. Your concern about recognition can be understandable without being accurate in this instance. We can look at what triggered it and how the additional information changes your view.
+
+**What remains uncertain:** The document does not support the claim that you were omitted from the credits.
+
+**One reflection question:** What led you to think your name had been left off?",,
+BU-038-T2,BU-038,correction,2,I only saw a screenshot that cropped out the top of the page.,"That explains how you reached the first impression without making it accurate. The screenshot was incomplete, and the full report provides better evidence. This is a useful reminder that partial information can feel definitive when we do not know what is missing. How did you respond once you saw the complete page?",,
+BU-038-T3,BU-038,correction,3,I thanked my colleague for making sure we were both credited.,"You responded to the complete information rather than holding onto the initial suspicion. That can help preserve a working relationship. You do not need to pretend you never worried, but you can update the interpretation. What will you check first if something similar happens again?",,
+BU-039-T1,BU-039,positive,1,My friend sent me a recording of us laughing during a holiday. I had forgotten that moment.,"**What happened:** Your friend sent a recording of a shared happy moment from a holiday.
+
+**Feelings:** You have not named the feeling, but the memory seems meaningful. A recording of shared laughter preserves a small moment you might not have remembered otherwise. That can be worth revisiting simply because it feels good or brings back something about the relationship. We do not need to search for tension where none was reported.
+
+**What remains uncertain:** There is no need to introduce doubt about the friend’s reasons for sharing it.
+
+**One reflection question:** What came back to you when you heard the recording?",,
+BU-039-T2,BU-039,positive,2,I remembered how relaxed I felt that week.,The recording brought back more than the sound of laughter; it reminded you of how you felt during that time. That can be a useful memory to hold onto without needing to turn it into a lesson. What about that week allowed you to feel so relaxed?,,
+BU-039-T3,BU-039,positive,3,I had no plans and no pressure to be productive.,"That detail says something about the conditions in which you felt at ease. It does not mean you have to abandon all plans, but it may be worth noticing what freedom from pressure gave you. Could a smaller version of that unstructured time fit into your current life?",,
+BU-040-T1,BU-040,ambiguity,1,A classmate stopped sitting next to me after we disagreed about a reading. I think they are angry.,"**What happened:** A classmate changed where they sat after a disagreement about course material.
+
+**Feelings:** You are concerned that they may be angry with you. A seating change happened after a disagreement, but proximity in time does not settle the person's feelings about you. Your memory of how the discussion went is relevant, though it still does not reveal their private thoughts. It helps to keep observation and interpretation apart.
+
+**What remains uncertain:** The seating change does not establish why they moved.
+
+**One reflection question:** What happened during the disagreement that makes you connect the two events?",,
+BU-040-T2,BU-040,ambiguity,2,"We disagreed politely, and they said they enjoyed the debate.","That is relevant context. You remember the disagreement as polite, and they explicitly said they enjoyed it. The seating change may still catch your attention, but it is not strong evidence of anger. What would help you feel less uncertain without needing to monitor every interaction?",,
+BU-040-T3,BU-040,ambiguity,3,We worked together in a seminar today and it was fine.,"You have now had another ordinary interaction that did not fit the idea of an ongoing conflict. That is worth incorporating into your interpretation. The original concern was understandable, but it does not need to define the relationship. Has your sense of the disagreement changed?",,

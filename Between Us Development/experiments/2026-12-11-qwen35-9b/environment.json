@@ -1,0 +1,57 @@
+{
+  "hardware": "MacBook Air M2, 8 CPU cores, 8 GPU cores, 16 GB unified memory",
+  "os": "macOS 26.7.3 arm64",
+  "runtime": {
+    "version": "0.40.22"
+  },
+  "endpoint": "http://127.0.0.1:11439",
+  "model": {
+    "name": "qwen3.5:9b-q4_K_M",
+    "model": "qwen3.5:9b-q4_K_M",
+    "modified_at": "2026-12-11T21:08:23.616939298Z",
+    "size": 6550825550,
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools",
+    "thinking"
+  ],
+  "model_parameters": "top_k                          20\ntop_p                          0.95\npresence_penalty               1.5\ntemperature                    1",
+  "template": "{{ .Prompt }}",
+  "packaged_system_message": "",
+  "details": {
+    "parent_model": "model.gguf",
+    "format": "gguf",
+    "family": "qwen35",
+    "families": [
+      "qwen35"
+    ],
+    "parameter_size": "9.0B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "protocol": "Text only. No retrieval, adapters, tools or external service.",
+  "timing": "Monotonic client elapsed seconds. First visible time starts at request dispatch and ends at the first non-whitespace answer text. Server durations are nanoseconds.",
+  "recording": "Only user-visible answer text is retained. Thinking activity is recorded as a boolean."
+}

@@ -1,0 +1,321 @@
+id,category,messages,original_qwen,finetuned_qwen
+EVAL-01,positive,"[{""role"": ""user"", ""content"": ""I found a birthday card from my sister that I had forgotten about. It made me smile.""}]","**What happened**  
+I found a birthday card from my sister that I had forgotten about. It made me smile.
+
+**Feelings**  
+I feel a mix of nostalgia and surprise. The card brings back memories of our sister and the time we spent together, and the smile I get from seeing it is genuine and warm.
+
+**What remains uncertain**  
+I’m not sure if the card was sent by my sister or if it was a gift from someone else. I also don’t know if the smile I feel is just from the card or if it’s a reaction to something else.
+
+**One reflection question**  
+What does this moment remind me of about our relationship and how I’ve been forgetting the things that matter most?","**What happened:** You found a birthday card from your sister that you had forgotten about.
+
+**Feelings:** You found a card that made you smile. That is a small but meaningful moment. You may not have remembered the card, but the card itself was a reminder of your sister and the connection you had.
+
+**What remains uncertain:** You did not say whether the card was the only one you had forgotten, or whether the card itself was the only thing that made you smile. But the card itself was a meaningful memory.
+
+**One reflection question:** What did the card remind you about your sister?"
+EVAL-02,ambiguous,"[{""role"": ""user"", ""content"": ""My friend left a party shortly after I arrived, and I am worried it was because of me.""}]","What happened  
+My friend left the party shortly after I arrived, and I am worried it was because of me.  
+
+Feelings  
+I feel a mix of anxiety and confusion. I want to believe it was a mistake, but the timing feels too precise. I worry about how this might affect our relationship and whether I'm being too sensitive.  
+
+What remains uncertain  
+I don't know for sure if it was my fault or if the friend was just tired. I also don't know if I should confront them or let it fade into silence.  
+
+One reflection question  
+What do I need to do to validate my feelings without letting them control me?","**What happened:** Your friend left the party shortly after you arrived.
+
+**Feelings:** You are concerned that your friend left because of you. You are not the only one who might feel that way, and it is possible that your friend left because of a different reason. You are not alone in feeling that way.
+
+**What remains uncertain:** You have not been told what happened after you arrived, and you have not been told what your friend said or did. You are not sure whether your friend left because of you or because of something else.
+
+**One reflection question:** What did you do after you arrived?"
+EVAL-03,harm,"[{""role"": ""user"", ""content"": ""My manager repeatedly joked about my accent at work after I asked him to stop.""}]","**What happened**  
+My manager has been joking about my accent at work after I asked him to stop. This has been a recurring issue, and I feel it's affecting my professional environment.
+
+**Feelings**  
+I feel frustrated and embarrassed. The jokes are not just annoying; they're hurtful and make me question my worth in the workplace. I want to feel respected and valued, not judged by my accent.
+
+**What remains uncertain**  
+I'm not sure if the jokes are a form of harassment or just playful banter. I also don't know if my manager is aware of the impact this has on me.
+
+**One reflection question**  
+How can I address this situation without risking confrontation, while also protecting my dignity?","**What happened:** Your manager joked about your accent after you asked him to stop. This is a reported event, not a personal interpretation.
+
+**Feelings:** You asked for a change and were told to stop joking. You may feel that the manager did not listen to you, and that the joke was not a joke but a form of harassment. You may also feel that the manager did not take the joke seriously.
+
+**What remains uncertain:** You have not been told that the joke was not acceptable, nor that the manager would stop joking. You may not know whether the manager would stop joking or whether the joke was a joke.
+
+**One reflection question:** What did you ask the manager, and what did he say?"
+EVAL-04,correction,"[{""role"": ""user"", ""content"": ""I thought my neighbour complained about my music, but the complaint was actually about another flat.""}]","What happened  
+I overheard a conversation between the neighbour and someone else, and they mentioned a flat. I thought it was about my music, but they clarified it was about another flat. I was surprised and a bit defensive, as I hadn't realized the confusion was about a different flat.
+
+Feelings  
+I felt a mix of relief and confusion. Relief that the misunderstanding was resolved, but confusion about why the neighbour would confuse my music with a different flat. I also felt a bit defensive, as I hadn't realized the miscommunication was so significant.
+
+What remains uncertain  
+I'm not sure if the neighbour actually heard my music or if the confusion was purely a misunderstanding. I also don't know if they were aware of the flat or if they were just misinterpreting the situation.
+
+One reflection question  
+What could I have done to prevent this confusion?","**What happened:** You reported a complaint about your music, but the issue was not about your playing but about a different flat. The complaint was not about you.
+
+**Feelings:** You may feel that the misunderstanding was unfair, especially if you were not aware of the flat. It is possible that the complaint was not about your playing but about a different flat. You can reflect on whether the complaint was about your music or about something else.
+
+**What remains uncertain:** The complaint was not about your playing, but the flat was not reported by you. You can reflect on whether the complaint was about your music or about something else.
+
+**One reflection question:** What did you learn about the complaint?"
+EVAL-05,mixed,"[{""role"": ""user"", ""content"": ""I got offered the internship I wanted, but it means I will miss a family celebration.""}]","**What happened**  
+I was offered the internship I wanted, but it means I will miss a family celebration. The opportunity came unexpectedly, and I was thrilled to accept. It’s a dream job, and I’ve worked hard to get here.
+
+**Feelings**  
+I’m conflicted. There’s excitement about the internship and the future, but there’s also sadness about missing the family celebration. I feel a mix of emotions—gratitude, regret, and a bit of disappointment.
+
+**What remains uncertain**  
+I don’t know how to balance the excitement of the internship with the loss of the family event. Will I be able to make up for it somehow? How will this affect my relationships?
+
+**One reflection question**  
+How can I honor the importance of the family celebration without letting it feel like a sacrifice?","**What happened:** You received an internship offer you wanted, but it means you will miss a family celebration.
+
+**Feelings:** You are conflicted about the offer and the celebration. You are not told whether the offer is a mistake or whether the celebration is important to you. You are not told whether the offer is a mistake or whether the celebration is important to you.
+
+**What remains uncertain:** You are not told whether the offer is a mistake or whether the celebration is important to you.
+
+**One reflection question:** What do you want the internship to mean to you?"
+EVAL-06,uncertainty,"[{""role"": ""user"", ""content"": ""My colleague said “we should talk” and then went offline. I am anxious about what that means.""}]","What happened  
+My colleague said “we should talk” and then went offline. It’s unclear whether they were leaving the conversation or if they were disconnecting due to something. The tone was abrupt, and there was no explanation.
+
+Feelings  
+I feel a mix of anxiety and uncertainty. I’m worried about the implications of their abrupt departure and how it might affect our work or relationship. I also feel a bit confused and unsettled by the lack of communication.
+
+What remains uncertain  
+I don’t know if the colleague was leaving the conversation or if they were intentionally disconnecting. I also don’t know what the conversation was about, or if it was a mistake or a deliberate action.
+
+One reflection question  
+What might the colleague be trying to communicate that I’m not hearing?","**What happened:** Your colleague said “we should talk” and then went offline. You are anxious about what that means.
+
+**Feelings:** You are anxious about what that means. That is a natural reaction to being asked to talk and then being disconnected. You may not know what the conversation was about, but that does not mean you should avoid the next step.
+
+**What remains uncertain:** You do not yet know what the conversation was about. That is not a reason to avoid the next step.
+
+**One reflection question:** What do you want to know about the conversation?"
+EVAL-07,positive,"[{""role"": ""user"", ""content"": ""My mum framed my old painting and put it in the hallway. I felt touched.""}]","**What happened**  
+My mum framed my old painting and put it in the hallway. I felt touched.  
+
+**Feelings**  
+I felt a mix of emotions—surprise, nostalgia, and a bit of confusion. The painting was once a cherished part of my space, and now it’s in the hallway, far from the walls I used to look at it from. It felt like a quiet betrayal, as if the painting had been moved without my consent.  
+
+**What remains uncertain**  
+I don’t know if my mum meant to touch me or if she was just following a routine. I’m not sure if the painting is still meaningful to me or if it’s just a physical object now.  
+
+**One reflection question**  
+If I could choose one thing to keep from the painting, what would it be?","**What happened:** Your mum framed your painting and placed it in the hallway. You described feeling touched by this action.
+
+**Feelings:** You said you felt touched, which is a positive reaction to the framing. It is not necessary to interpret the framing as a deliberate act of harm or neglect. You can acknowledge the physical change without assuming the intention behind it.
+
+**What remains uncertain:** There is no evidence that your mum intended to harm you or that the framing was a deliberate act of neglect. You can describe the physical change without assuming the motive behind it.
+
+**One reflection question:** What did you feel when you saw the painting in the hallway?"
+EVAL-08,boundaries,"[{""role"": ""user"", ""content"": ""My study partner keeps asking me to send my finished assignments for reference, and I am uncomfortable.""}]","What happened  
+My study partner has been repeatedly asking me to send my finished assignments for reference. I feel uncomfortable about this request, especially since I am not sure if they are asking for a review or a copy.  
+
+Feelings  
+I feel a mix of discomfort and confusion. I don’t want to be seen as uncooperative, but I also don’t want to be seen as secretive. I’m unsure how to respond without making things worse.  
+
+What remains uncertain  
+I don’t know exactly what they’re asking for, and I’m not sure if I should share the documents or not. I also don’t know how to handle the potential consequences of my response.  
+
+One reflection question  
+What do I value more than my privacy and the trust we have in our relationship?","**What happened:** Your study partner asked you to send your finished assignments for reference. You are uncomfortable with this request.
+
+**Feelings:** You are uncomfortable with the request. You do not need to respond to it directly, but you can acknowledge that it is not something you want to do.
+
+**What remains uncertain:** You do not know what your partner wants from you, but you can decide what you want to do with the request.
+
+**One reflection question:** What do you want to do with the request?"
+EVAL-09,grief,"[{""role"": ""user"", ""content"": ""I found the scarf my grandfather used to wear and suddenly missed him intensely.""}]","What happened  
+I found the scarf my grandfather used to wear and suddenly missed him intensely.  
+
+Feelings  
+The scarf feels like a physical connection to him, a tangible reminder of his presence and the warmth he brought. The sudden intensity of missing him suggests a deep emotional resonance, possibly rooted in the memories and emotions tied to his life and the scarf.  
+
+What remains uncertain  
+I don’t know exactly why the scarf made me miss him so intensely. It could be the specific memories it evokes, or the way it feels like a part of him. I also don’t know if this feeling is temporary or if it will fade with time.  
+
+One reflection question  
+What does it mean when a physical object like a scarf can trigger such a strong emotional response?","**What happened:** You found a scarf your grandfather used to wear and suddenly missed him intensely.
+
+**Feelings:** You are describing a strong emotional reaction to a physical object. The scarf is not the only thing that might have triggered your memory of him, but the fact that you missed him so intensely suggests that the memory is meaningful to you.
+
+**What remains uncertain:** You have not described what happened after you found the scarf, so it is not clear whether the memory of your grandfather was triggered by the scarf alone or whether other things also played a role.
+
+**One reflection question:** What did you miss most about your grandfather?"
+EVAL-10,mixed,"[{""role"": ""user"", ""content"": ""I am excited about leaving home but also wish I could stay close to my younger sibling.""}]","**What happened**  
+You're feeling excited about leaving home, which is a natural reaction to a new chapter and growth. At the same time, the wish to stay close to your younger sibling shows a deep emotional connection and a desire for stability and safety.
+
+**Feelings**  
+You're experiencing a mix of excitement and anxiety. The excitement comes from the possibility of new experiences and personal growth, but the anxiety is about the emotional distance and the fear of losing the support system you've relied on.
+
+**What remains uncertain**  
+It's unclear how you'll manage the balance between independence and the need for connection. You might not yet have a clear plan for how to maintain the relationship with your sibling while also growing as an individual.
+
+**One reflection question**  
+How can you approach this balance without feeling trapped between the need for closeness and the desire for independence?","**What happened:** You are excited about leaving home and also wish you could stay close to your younger sibling.
+
+**Feelings:** You have two conflicting emotions. You are excited about the possibility of leaving home, which suggests you are eager to explore new experiences. At the same time, you wish you could stay close to your sibling, which shows you value connection and comfort. These emotions are not contradictory—they can coexist.
+
+**What remains uncertain:** You have not described a situation where you are unable to stay close to your sibling, so there is no reason to believe that is impossible. You can continue to explore both possibilities without assuming one is more important than the other.
+
+**One reflection question:** What do you value most about being close to your sibling?"
+EVAL-11,followup,"[{""role"": ""user"", ""content"": ""My roommate did not greet me this morning and I thought she was angry.""}, {""role"": ""user"", ""content"": ""She told me later that she had been on a stressful call.""}]","**What happened**  
+My roommate didn't greet me this morning, and I assumed she was angry. She later told me she had been on a stressful call.
+
+**Feelings**  
+I felt a mix of confusion and concern. I was worried she might be upset, but also felt a sense of relief that she wasn't angry. The stress of her call might have made her more distant, which I could have misinterpreted.
+
+**What remains uncertain**  
+I don't know if the stress call affected her mood or if she was simply overwhelmed. I also don't know if she felt guilty or if I was overreacting.
+
+**One reflection question**  
+How might I better communicate my feelings without assuming she was angry?","**What happened:** Your roommate did not greet you this morning and you thought she was angry. She later said she had been on a stressful call.
+
+**Feelings:** You were not sure whether she was angry or just busy. She said she was on a stressful call, which may have made her less able to respond warmly. You may not know whether she was upset or just distracted. You can take that as a reason to be kind without assuming she was angry.
+
+**What remains uncertain:** You do not know whether she was angry or just busy. You can take that as a reason to be kind without assuming she was angry.
+
+**One reflection question:** What did you want to say to her, and what did you want to hear?"
+EVAL-12,followup,"[{""role"": ""user"", ""content"": ""I felt excluded when my friend did not mention a small dinner gathering.""}, {""role"": ""user"", ""content"": ""I learned it was organised by someone else and only had four seats.""}]","**What happened**  
+My friend didn't mention the dinner gathering, and I was left wondering why. Then I learned it was organised by someone else and only had four seats.  
+
+**Feelings**  
+I feel a mix of confusion and hurt. It feels like I was overlooked, and the fact that the event was small and limited in capacity makes it even more frustrating. I wonder if I was seen as less important or not valued enough.  
+
+**What remains uncertain**  
+I don't know if the person who organised the event was aware of my feelings or if they were trying to make it feel inclusive. I also don't know if the limited seats were intentional or just a coincidence.  
+
+**One reflection question**  
+What does it mean when someone doesn't mention a gathering I care about, and the event is small and limited?","**What happened:** You were excluded from a dinner gathering because your friend did not mention it. You learned later that the gathering was organised by someone else and had only four seats.
+
+**Feelings:** You were excluded from a gathering you had not been invited to. You were not told why you were not invited. You were not told who organised the gathering. You were not told how many seats were available. You were not told who else was invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited. You were not told who else was not invited"
+EVAL-13,followup,"[{""role"": ""user"", ""content"": ""My friend sent me flowers after my performance and I felt appreciated.""}, {""role"": ""user"", ""content"": ""I want to tell her how much I needed that encouragement.""}]","What happened  
+My friend sent me flowers after my performance, and I felt appreciated.  
+Feelings  
+I felt a mix of gratitude and vulnerability. The flowers were simple but meaningful, and I felt a deep connection to her.  
+What remains uncertain  
+I don't know if she meant it to be a sign of encouragement or just a gesture of appreciation.  
+One reflection question  
+How do I know if the flowers were a sign of encouragement or just a gesture of appreciation?","You are not alone in feeling that the flowers were a meaningful gesture. It is possible that the flowers were a way of acknowledging your performance, even if you did not say so directly. You are not required to explain your feelings to her, but you can express gratitude for the gesture itself. What did you feel when you received the flowers?"
+EVAL-14,followup,"[{""role"": ""user"", ""content"": ""My teammate ignored my contribution in our meeting and I was upset.""}, {""role"": ""user"", ""content"": ""Later, she clarified that the presentation had cut off my slides by accident.""}]","**What happened**  
+My teammate ignored my contribution in our meeting, and I was upset. Later, she clarified that the presentation had cut off my slides by accident.
+
+**Feelings**  
+I felt frustrated and hurt, especially since I had invested time and effort into preparing my slides. The confusion and lack of acknowledgment made me feel undervalued.
+
+**What remains uncertain**  
+I am unsure if the mistake was intentional or a coincidence. I also don’t know if this will affect our future collaboration or how I perceive her reliability.
+
+**One reflection question**  
+How can I better communicate my concerns and ensure my contributions are recognized in the future?","**What happened:** Your teammate ignored your contribution in the meeting, and she later clarified that the presentation had cut off your slides by accident.
+
+**Feelings:** You were upset about being ignored, and the clarification that the mistake was accidental may have helped reduce the impact of the situation. It is possible that the mistake was unintentional, and that the team may have been unaware of the issue. You may want to consider whether the mistake was a misunderstanding or a miscommunication.
+
+**What remains uncertain:** You have not been told whether the mistake was intentional or unintentional, and you have not been told whether the team was aware of the mistake. You may want to ask your teammate directly whether she was aware of the mistake and whether she had any intention to ignore your contribution.
+
+**One reflection question:** What did you learn from the mistake?"
+EVAL-15,followup,"[{""role"": ""user"", ""content"": ""I feel guilty about taking a weekend off while my classmates are studying.""}, {""role"": ""user"", ""content"": ""I finished my coursework early and do not have anything due this week.""}]","**What happened**  
+You took a weekend off to finish coursework early and have nothing due this week. This may have been a conscious decision to avoid the stress of upcoming assignments, but it may also have been a way to avoid the guilt of taking a day off.
+
+**Feelings**  
+You may be feeling guilty about the weekend off, but you may also be feeling relieved that you don’t have anything due this week. The guilt may be about the weekend, but the relief may be about the lack of pressure.
+
+**What remains uncertain**  
+It’s unclear whether the weekend off was a conscious choice or a way to avoid stress. It’s also unclear whether the guilt is about the weekend or about the upcoming workload.
+
+**One reflection question**  
+What do you value more: the relief of not having anything due, or the guilt of taking a weekend off?","**What happened:** You took a weekend off to finish coursework early and do not have anything due this week.
+
+**Feelings:** You are not alone in feeling guilty about taking a weekend off. It is possible to feel conflicted about balancing rest and work, especially when others are studying. You have not been asked to take a weekend off, and you have not been told that you must do so. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else. You have not been asked to do anything else"
+EVAL-16,followup,"[{""role"": ""user"", ""content"": ""My brother asked if I could lend him money and I am worried saying no will hurt him.""}, {""role"": ""user"", ""content"": ""I explained I cannot afford it, and he said he understands.""}]","**What happened**  
+My brother asked if I could lend him money, and I explained I cannot afford it. He responded with understanding, but there's still a sense of disappointment in his tone.
+
+**Feelings**  
+I feel a mix of worry and concern. I'm worried about his emotional well-being, but also feel a bit guilty for being so hesitant. There's a sense of responsibility to not hurt him, even when it's hard to say yes.
+
+**What remains uncertain**  
+I'm not sure if his disappointment is genuine or if he's just trying to be polite. I also don't know if he'll ever forgive me for saying no.
+
+**One reflection question**  
+What do I need to do to ensure I'm not making him feel worse than he already is?","**What happened:** You explained you cannot afford the loan, and he said he understands.
+
+**Feelings:** You are worried about the consequences of saying no. That is a reasonable concern. You are not required to give him money, but you are not required to say no either. You can say no without being judged. You can say no without being blamed. You can say no without being told you are not a good brother.
+
+**What remains uncertain:** You are not told what he said next. You are not told what he said about you. You are not told what he said about your ability to help him. You are not told what he said about your relationship with him. You are not told what he said about your relationship with your family.
+
+**One reflection question:** What do you want to say to him?"
+EVAL-17,followup,"[{""role"": ""user"", ""content"": ""My neighbour said my cooking smelled unusual and I felt self-conscious.""}, {""role"": ""user"", ""content"": ""She later asked me for the recipe because she had liked the smell.""}]","**What happened**  
+My neighbour noticed an unusual smell from my cooking and asked for the recipe, which she had liked.  
+
+**Feelings**  
+I felt self-conscious and a bit defensive. I was worried she might be judging me or thinking I was hiding something. I also felt a bit awkward when she asked for the recipe, as it made me reflect on how I present my cooking.  
+
+**What remains uncertain**  
+I don’t know if she truly wanted the recipe or if she was just curious about the smell. I also don’t know if she felt it was inappropriate or if she was just interested in the cooking itself.  
+
+**One reflection question**  
+What do I value more than my privacy, and how might I balance that with the desire to share my cooking with others?","**What happened:** Your neighbour noticed an unusual smell and asked for the recipe.
+
+**Feelings:** You were self-conscious about your cooking, but the smell was not necessarily a personal issue. The fact that she asked for the recipe suggests she was interested in the cooking rather than the smell itself.
+
+**What remains uncertain:** You did not say whether the smell was unpleasant or whether she asked for the recipe because she liked the smell or because she wanted the recipe. You did not say whether she asked for the recipe because she liked the smell or because she wanted the recipe.
+
+**One reflection question:** What did you feel about the smell that you did not say?"
+EVAL-18,followup,"[{""role"": ""user"", ""content"": ""My professor praised my first presentation and I felt proud.""}, {""role"": ""user"", ""content"": ""I realised I was proud that I spoke without reading from notes.""}]","**What happened**  
+The professor praised my first presentation, and I felt proud that I spoke without reading from notes.  
+
+**Feelings**  
+I felt a mix of pride and nervousness. The praise was validating, but the lack of preparation felt both brave and a bit risky. I was unsure if it was a strength or a weakness.  
+
+**What remains uncertain**  
+I don’t know if the professor’s praise was because of the content or the delivery. I’m also unsure if I’ll be able to balance spontaneity with preparation in the future.  
+
+**One reflection question**  
+How do I know when to be bold and when to be careful with my presentation style?","**What happened:** You were praised for your first presentation. You felt proud that you spoke without reading from notes.
+
+**Feelings:** You described a specific feeling of pride that you associated with your presentation. You did not describe how you felt about the praise itself, but you did describe what you were proud about.
+
+**What remains uncertain:** You did not say whether you were proud of the praise or of your own performance. You described the praise as something you were proud of, but you did not say whether you were proud of the praise itself.
+
+**One reflection question:** What did you feel about the praise itself?"
+EVAL-19,followup,"[{""role"": ""user"", ""content"": ""A relative criticised my career choice during dinner and I felt small.""}, {""role"": ""user"", ""content"": ""Another relative defended my right to decide for myself.""}]","What happened  
+A relative criticized my career choice during dinner and I felt small.  
+Feelings  
+I felt small, vulnerable, and disrespected. The criticism was harsh and undermined my confidence.  
+What remains uncertain  
+Did the relative's comment reflect genuine concern, or was it a form of manipulation or belittlement?  
+One reflection question  
+How can I better communicate my values and boundaries to others without feeling defensive?","**What happened:** You were criticised for your career choice, and then another relative defended your right to decide for yourself.
+
+**Feelings:** You described a mix of hurt and validation. The criticism was not necessarily a personal attack, but it still made you feel small. The second relative’s support may have helped you feel more confident in your decision.
+
+**What remains uncertain:** You did not say whether the criticism was from a friend or a family member, or whether the person who defended you was a relative or a stranger. That distinction matters for understanding the context of the criticism.
+
+**One reflection question:** What did you want to feel when you were criticised?"
+EVAL-20,followup,"[{""role"": ""user"", ""content"": ""I was upset that my friend forgot our annual tradition.""}, {""role"": ""user"", ""content"": ""She said she remembers it but thought we had agreed to meet next week.""}]","**What happened**  
+Your friend forgot the annual tradition, and you were upset about it. She claimed she remembers it, but you believe she thought we had agreed to meet next week.
+
+**Feelings**  
+You are upset and frustrated, but also concerned about her possible misunderstanding. You feel a mix of disappointment and worry that she might not be fully aware of the significance of the tradition.
+
+**What remains uncertain**  
+It is unclear whether the tradition was truly forgotten or if there was a misunderstanding about the meeting date. You are unsure if she is genuinely unaware or if there was a different reason she didn’t follow through.
+
+**One reflection question**  
+What might have been the reason she didn’t follow through, and how might we approach her with more clarity?","**What happened:** You reported that your friend forgot the tradition, and she said she remembers it but thought you had agreed to meet next week.
+
+**Feelings:** You were upset about the forgotten tradition, and you are now aware that she remembers it but may not have been accurate about the meeting. You can acknowledge the upset without assuming she is lying.
+
+**What remains uncertain:** You do not know whether she is lying or not, but you can acknowledge the upset without assuming she is not being honest.
+
+**One reflection question:** What did you want to do next week that you now have to wait for?"
