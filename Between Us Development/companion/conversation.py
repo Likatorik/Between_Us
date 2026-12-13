@@ -2,7 +2,7 @@
 from copy import deepcopy
 import json
 import re
-
+from pathlib import Path
 from urllib.request import ProxyHandler, Request, build_opener
 
 import safety
@@ -25,11 +25,8 @@ FORMAT = {
         },
     },
 }
-PROMPT = """You are Between Us. Speak warmly and naturally, as an equal. Answer a straightforward question directly. Celebrate good news without analysing it. Respect corrections and the person's right to decide for themselves.
-
-For reflection, use the person's own details and emotions. Add something useful beyond repeating what they said. When intentions are unclear, gently distinguish the event from the meaning they fear. Leave other people's motives open. For a misunderstanding, ask one specific question about what led them to their interpretation if it helps. Don't ask what caused a feeling if they already told you. Skip formulaic openings like "It sounds like". Never invent feelings, fears or motives. Use one to three short spoken sentences. At most one question. No rhetorical questions or stage directions.
-
-Prioritise safety over reflection for abuse or danger. Offer safe, practical help. Avoid blame, confrontation, guessed locations, phone numbers and promises of safety. You cannot send help or act as a therapist."""
+PROMPT = (Path(__file__).parent / "prompts/reflection.txt").read_text(encoding="utf-8").strip()
+SAFETY = """Prioritise safety over reflection for abuse or danger. Offer safe, practical help. Avoid blame, confrontation, guessed locations, phone numbers and promises of safety. You cannot send help or act as a therapist."""
 
 OUTPUT = """Write only conversational words in reply. Separately choose reaction: concern for danger or abuse, empathy for vulnerability, happy for clear good news, neutral otherwise."""
 SAFETY_TASKS = {
@@ -39,17 +36,21 @@ SAFETY_TASKS = {
 }
 
 
-# A narrow cue for a person actively questioning their interpretation.
-# Leave casual conversation, safety disclosures and factual recall alone.
-REFLECT = re.compile(
-    r"\b(?:what (?:am i|i['’]m|i might be) assuming|am i (?:assuming|reading too much)|"
-    r"jumping to conclusions|keep thinking i (?:upset|hurt|offended)|"
-    r"wonder(?:ing)? if (?:she|he|they) (?:meant|wanted|was|were)|"
-    r"help me (?:sort out|understand) (?:my assumptions|what happened))\b", re.I)
+FIRST_TURN = """For a relationship difficulty, write reply as if talking to a friend. Lead with a detail they gave. Be precise about what is unknown. For example, “A short reply can sting when you were excited to share something. Its length alone doesn't tell you what he thought of the news.” Put a single specific open question in question. For facts, recall, good news or a resolved issue, give a natural direct reply and leave question empty."""
+FOLLOW_UP = """Respond to the NEW detail in the latest message. Don't repeat your previous acknowledgement or question. What has changed or become clearer? Use their own words for what matters. Put your response in reply and one fresh open question in question only if the difficulty is still open. For recall, facts, good news or resolution answer directly and leave question empty."""
 
 
-def needs_reflection(text):
-    return bool(REFLECT.search(text) and not safety.risk(text) and not SENSITIVE.search(text))
+RECALL = re.compile(
+    r"\b(?:what (?:did i (?:say|tell you|mention|share|ask)|was i (?:worried|feeling|thinking)|"
+    r"have i (?:said|told you|mentioned))|(?:do you remember|remind me) (?:what|who|when|where|which))\b", re.I)
+RECALL_TASK = ("This is a question about an earlier turn. Answer directly in one sentence, "
+               "using only the user's own words from that turn. Do not infer a deeper concern "
+               "or ask a follow-up. If the detail is absent, say so.")
+
+
+def allows_question_field(text):
+    # Gemma can leave this field empty. Sensitive replies keep their separate safety path.
+    return not (safety.risk(text) or SENSITIVE.search(text) or RECALL.search(text))
 
 
 def output_format(reflect):
@@ -63,18 +64,13 @@ def output_format(reflect):
 
 
 def instructions(messages):
-    task = SAFETY_TASKS.get(safety.risk(messages[-1]["content"]), "")
-    if needs_reflection(messages[-1]["content"]):
-        return ("You are Between Us. Prioritise safe practical support for danger or abuse. "
-                "Otherwise, help the person examine an assumption gently. In reply, acknowledge any "
-                "stated feeling and distinguish what they know "
-                "from what they are guessing about someone else, using the details they gave. "
-                "Do not guess the other person's reasons. In question, ask one short, specific question "
-                "that helps them weigh the evidence themselves. Use natural spoken language. " + OUTPUT)
-    if len(messages) > 1 and not task:
-        task = ("Use the newest information. When asked about an earlier turn, give a direct answer "
-                "using only the user's own words from that turn. Do not infer a deeper concern or ask a follow-up.")
-    return "\n\n".join(part for part in (PROMPT, OUTPUT, task) if part)
+    text = messages[-1]["content"]
+    task = SAFETY_TASKS.get(safety.risk(text), "")
+    if RECALL.search(text) and not task and not SENSITIVE.search(text):
+        task = RECALL_TASK
+    elif allows_question_field(text):
+        task = FOLLOW_UP if len(messages) > 1 else FIRST_TURN
+    return "\n\n".join(part for part in (PROMPT, SAFETY, OUTPUT, task) if part)
 
 
 # Conservative backstop for the expression and automatic audio, not a risk assessment.
@@ -124,13 +120,14 @@ def parse_answer(choice, user_text):
         raise ValueError()
     obj = json.loads(choice["message"]["content"])
     fields = {"reply", "reaction"}
-    if needs_reflection(user_text):
+    if allows_question_field(user_text) and isinstance(obj, dict) and "question" in obj:
         fields.add("question")
     if not isinstance(obj, dict) or set(obj) != fields or not valid_words(obj["reply"]):
         raise ValueError()
     reply = obj["reply"].strip()
     question = obj.get("question")
-    if question and valid_words(question) and "?" not in reply and obj["reaction"] != "concern":
+    if (valid_words(question) and question.count("?") == 1 and "?" not in reply
+            and obj["reaction"] not in ("happy", "concern")):
         combined = f"{reply} {question.strip()}"
         if valid_words(combined):
             reply = combined
@@ -171,7 +168,7 @@ def _generate(messages):
         "model": MODEL, "messages": [{"role": "system", "content": instructions(messages)}, *messages],
         "temperature": 0.3, "top_p": 0.9, "max_tokens": 256,
         "reasoning_effort": "none", "store": False, "stream": False,
-        "response_format": output_format(needs_reflection(messages[-1]["content"])),
+        "response_format": output_format(allows_question_field(messages[-1]["content"])),
     }
     request = Request(BASE + "/v1/chat/completions", data=json.dumps(payload).encode(),
                       headers={"Content-Type": "application/json"})

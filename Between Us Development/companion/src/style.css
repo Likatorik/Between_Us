@@ -214,3 +214,31 @@ textarea::placeholder { color: #92849f; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.composer textarea { min-width: 0; }
+.mic {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 46px;
+  margin-inline: -4px;
+  color: var(--lavender);
+  border-radius: 999px;
+}
+.mic:enabled:hover, .mic[data-active="true"] { color: var(--plum); background: #f1e9fa; }
+.mic:disabled, .action button:disabled { opacity: .45; }
+.mic-note { margin-top: 16px; font-size: 13px; text-align: center; color: #76568f; }
+.mic-note[data-recording="true"]::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--lavender);
+  margin-right: 6px;
+}
+@media (max-width: 760px) and (orientation: portrait), (max-width: 600px) {
+  .mic { width: 34px; height: 38px; margin-inline: -7px; }
+  .mic-note { margin-top: 10px; font-size: 12px; }
+}

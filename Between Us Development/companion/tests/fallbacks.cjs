@@ -1,7 +1,7 @@
 // Failure injection stays in a fresh browser context. No real assets are modified.
 const { chromium } = require('playwright');
 const { strict: assert } = require('node:assert');
-const url = 'http://127.0.0.1:8766/';
+const url = `http://127.0.0.1:${process.env.BETWEEN_US_PORT || 8766}/`;
 
 (async () => {
   const browser = await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true,args:['--mute-audio']});
@@ -24,7 +24,9 @@ const url = 'http://127.0.0.1:8766/';
       await page.getByRole('textbox').fill(text);
       await page.getByRole('textbox').press('Enter');
     };
+    const enter = () => page.getByRole('button',{name:"Let's talk"}).click();
     await page.goto(url);
+    await enter();
     await page.waitForSelector('video[data-show="true"][src="/media/idle.mp4"]');
     await send('This is a test.');
     await page.waitForSelector('.portrait[data-state="listening"] video[data-show="true"][src="/media/idle.mp4"]');
@@ -43,6 +45,7 @@ const url = 'http://127.0.0.1:8766/';
     console.log('Missing neutral, corrupt listening, speech failure, text continuation, retry and reset passed');
     await page.route('**/media/*.mp4',route=>route.fulfill({status:404}));
     await page.reload();
+    await enter();
     await page.waitForFunction(()=>document.querySelector('.still[data-show="true"] img')?.naturalWidth>0);
     assert.equal(await page.locator('video[data-show="true"]').count(),0);
     console.log('All clips unavailable, still portrait decoded');

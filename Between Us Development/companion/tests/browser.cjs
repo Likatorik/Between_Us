@@ -3,12 +3,12 @@ const { chromium } = require('playwright');
 const { strict: assert } = require('node:assert');
 const path = require('node:path');
 const fs = require('node:fs');
-const base = 'http://127.0.0.1:8766/';
-const out = path.resolve(__dirname, '../../../.local/checks');
+const base = `http://127.0.0.1:${process.env.BETWEEN_US_PORT || 8766}/`;
+const out = path.resolve(__dirname, '../../../.local/checks/refinements');
 fs.mkdirSync(out, { recursive: true });
 const log = [];
 const errors = [];
-const visible = 'video[data-show="true"]';
+
 const stamp = () => performance.now();
 const seconds = start => +((stamp() - start) / 1000).toFixed(2);
 
@@ -19,6 +19,7 @@ async function verify(browser) {
   page.on('request', r => { if (!r.url().startsWith(base) && !r.url().startsWith('blob:')) errors.push('Remote resource'); });
   await page.addInitScript(() => {
     window.events = [];
+    window.frames = [];
     const Original = window.Audio;
     window.Audio = class extends Original {
       constructor(...args) {
@@ -60,7 +61,7 @@ async function verify(browser) {
     assert(layout.fits && !layout.overflow);
   }
   async function send(text, label, mode) {
-    await page.evaluate(() => window.events = []);
+    await page.evaluate(() => { window.events = []; window.frames = []; });
     const api = page.waitForResponse(r=>r.url()===base+'api/chat');
     const speech = mode==='voice' ? page.waitForRequest(r=>r.url()===base+'api/speech') : null;
     await textbox.fill(text);
@@ -79,10 +80,11 @@ async function verify(browser) {
     if (speech) {
       const req = await speech;
       assert.deepEqual(req.postDataJSON(),{text:reply});
-      await page.waitForSelector('.portrait[data-state="talking"] video[data-show="true"][src="/media/speaking.mp4"]');
+      await page.waitForSelector('.portrait[data-state="talking"] video[data-show="true"][src="/media/talking_v2.mp4"]');
       result.firstAudioSeconds = seconds(start);
       result.audioDuration = await page.evaluate(()=>window.lastAudio.duration);
       assert(await page.evaluate(()=>!window.lastAudio.paused && document.querySelector('video[data-show="true"]').loop));
+      assert(await button('Dictate message').isDisabled());
       if(label==='misunderstanding') {
         await shoot('talking');
         await page.waitForFunction(()=>window.events.some(([s])=>s==='ended') || window.lastAudio.currentTime>5.3);
@@ -97,21 +99,42 @@ async function verify(browser) {
     }
     result.events = await page.evaluate(()=>window.events);
     console.log(result.events);
-    fs.writeFileSync(path.join(out,'live.json'), JSON.stringify(log,null,2));
     assert(result.events.some(([s])=>s==='listening'));
     if (reaction !== 'neutral') assert(result.events.some(([s])=>s===reaction));
     const sequence = result.events.map(event=>event[0]);
     if (speech) {
       assert(sequence.indexOf('playing')>=0 && sequence.indexOf('playing')<sequence.indexOf('talking'));
+      const frames = await page.evaluate(()=>window.frames);
+      result.frameCount = frames.length;
+      result.maxFrameIntervalMs = Math.round(Math.max(...frames.slice(1).map(([time],i)=>time-frames[i][0])));
+      result.loopCount = frames.slice(1).filter(([,pos],i)=>pos < frames[i][1]).length;
+      assert(frames.length > 0);
+      assert(!sequence.slice(sequence.indexOf('talking'),sequence.indexOf('ended')).includes('rest'));
+      assert(!sequence.slice(sequence.indexOf('talking'),sequence.indexOf('ended')).includes('/media/neutral.mp4'));
+      if (result.audioDuration > 5.4) assert(result.loopCount >= 1);
+      console.log('Video frames, longest interval (ms), loops',result.frameCount,result.maxFrameIntervalMs,result.loopCount);
       const end = result.events.find(([s])=>s==='ended');
       const rested = result.events.filter(([s])=>s==='rest').at(-1);
       assert(end && rested && Math.abs(rested[1]-end[1])<500);
     } else assert(!sequence.includes('playing'));
+    fs.writeFileSync(path.join(out,'live.json'), JSON.stringify(log,null,2));
     console.log('playback', result.firstAudioSeconds,result.audioDuration, result.looped);
   }
 
   await page.goto(base);
+  assert.equal(await page.getByRole('textbox').count(),0);
+  await page.getByText('A little space for yourself.').waitFor();
+  await button("Let's talk").click();
   await rest();
+  await page.evaluate(()=>{
+    const clip = document.querySelector('video[src="/media/talking_v2.mp4"]');
+    const sample = (now, frame) => {
+      if (window.lastAudio && !window.lastAudio.paused && !window.lastAudio.ended)
+        window.frames.push([now,frame.mediaTime]);
+      clip.requestVideoFrameCallback(sample);
+    };
+    clip.requestVideoFrameCallback(sample);
+  });
   assert(await page.locator('video').evaluateAll(nodes=>nodes.every(n=>n.muted && !n.controls && n.videoWidth===960)));
   await dimensions(1440,900,'welcome');
   await dimensions(390,844,'mobile');

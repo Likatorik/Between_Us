@@ -50,9 +50,9 @@ class ChatTests(unittest.TestCase):
 
     def test_reflective_question_is_plain_text_and_safety_takes_priority(self):
         message = "Can you help me see what I'm assuming?"
-        self.assertTrue(chat.needs_reflection(message))
-        self.assertFalse(chat.needs_reflection(message + " He just hit me."))
-        self.assertFalse(chat.needs_reflection("What is the capital of Italy?"))
+        self.assertTrue(chat.allows_question_field(message))
+        self.assertFalse(chat.allows_question_field(message + " He just hit me."))
+        self.assertFalse(chat.allows_question_field("My partner monitors my phone."))
         data = {"reply": "You haven't heard back.", "reaction": "empathy",
                 "question": "What made you think they were angry?"}
         raw = {"finish_reason": "stop", "message": {"content": json.dumps(data)}}
@@ -60,6 +60,33 @@ class ChatTests(unittest.TestCase):
         self.assertEqual(result["reply"], data["reply"] + " " + data["question"])
         self.assertFalse(result["support"])
         self.assertNotIn("question", result)
+
+    def test_questions_respect_the_conversation(self):
+        first = [{"role":"user","content":"I felt ignored."}]
+        second = first + [{"role":"assistant","content":"What happened?"},
+                          {"role":"user","content":"She had to get back to work."}]
+        self.assertIn(chat.PROMPT, chat.instructions(first))
+        self.assertIn(chat.FIRST_TURN, chat.instructions(first))
+        self.assertIn(chat.FOLLOW_UP, chat.instructions(second))
+        self.assertIn(chat.SAFETY, chat.instructions(second))
+        self.assertNotIn(chat.FOLLOW_UP, chat.instructions(second + [
+            {"role":"user","content":"Someone is threatening me."}]))
+        for text, reaction, question in [
+            ("Rome.", "neutral", ""),
+            ("What matters to you?", "empathy", "Why?"),
+            ("Congratulations!", "happy", "How did that feel?"),
+            ("I hear you.", "empathy", "Why? What else?"),
+        ]:
+            data = {"reply": text, "reaction": reaction, "question": question}
+            raw = {"finish_reason": "stop", "message": {"content": json.dumps(data)}}
+            self.assertEqual(chat.parse_answer(raw, "Hello")["reply"], text)
+
+    def test_direct_recall_does_not_force_more_reflection(self):
+        text = "Remind me what I said about her earlier."
+        self.assertFalse(chat.allows_question_field(text))
+        self.assertIn(chat.RECALL_TASK, chat.instructions([{"role":"user", "content":text}]))
+        self.assertIn(chat.SAFETY_TASKS["urgent"], chat.instructions([
+            {"role":"user", "content":text + " She is threatening me now."}]))
 
     def test_roles_and_bounds(self):
         for invalid in ({"message": " "}, {"message": "a"*2001}, {"message": "hi", "history": [{}]},
@@ -92,6 +119,7 @@ class VideoTests(unittest.TestCase):
     def test_media_allowlist(self):
         self.assertIn("/media/neutral.mp4", MEDIA)
         self.assertIn("/media/speaking.mp4", MEDIA)
+        self.assertIn("/media/talking_v2.mp4", MEDIA)
         self.assertTrue(all(file.suffix in (".mp4", ".png") for file in MEDIA.values()))
         self.assertTrue(all(".." not in key for key in MEDIA))
 

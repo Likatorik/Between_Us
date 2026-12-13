@@ -5,5 +5,5 @@
   "empathy":   { "file": "empathy.mp4",   "duration": 2050 },
   "happy":     { "file": "smiling.mp4",   "duration": 1850 },
   "concern":   { "file": "empathy.mp4",   "duration": 1750 },
-  "talking":   { "file": "speaking.mp4" }
+  "talking":   { "file": "talking_v2.mp4", "fallback": "speaking.mp4" }
 }

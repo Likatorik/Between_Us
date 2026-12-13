@@ -5,10 +5,13 @@ import './style.css';
 import { createDirector } from './director';
 import { Portrait } from './Portrait';
 import { createSpeech } from './speech';
+import { createDictation } from './dictation';
+import { Introduction } from './Introduction';
 
 const glyphs = {
   voice: <><path d="M11 4.5 5.8 9H3v6h2.8l5.2 4.5z"/><path d="M15 8a5.5 5.5 0 0 1 0 8m3-11a9.4 9.4 0 0 1 0 14"/></>,
   muted: <><path d="M11 4.5 5.8 9H3v6h2.8l5.2 4.5z"/><path d="m16 10 5 5m0-5-5 5"/></>,
+  microphone: <><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></>,
   plus: <path d="M12 5v14M5 12h14"/>,
   send: <path d="M12 19V5m-6 6 6-6 6 6"/>,
   stop: <rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor" stroke="none"/>,
@@ -48,18 +51,33 @@ function App() {
   const input = useRef(null);
   const voiceEnabled = useRef(true);
   const playing = audio === 'speaking' || audio === 'loading';
+  const [mic, setMic] = useState({ phase: 'idle', note: '' });
+  const [dictation] = useState(() => createDictation(setMic, text => {
+    setDraft(previous => [previous.trimEnd(), text].filter(Boolean).join(' ').slice(0, 2000));
+    input.current?.focus();
+  }));
+  const dictating = mic.phase !== 'idle';
+  const recording = mic.phase === 'recording';
+  const micLabel = recording ? 'Stop recording' : dictating ? 'Cancel dictation' : 'Dictate message';
   const latest = messages.at(-1);
   const empty = !messages.length;
 
   useEffect(() => {
+    const hide = () => { if (document.hidden && dictation.active()) dictation.cancel(); };
     const leave = () => {
+      dictation.cancel();
       request.current?.abort();
       speech.forget();
       director.dispose();
     };
+    document.addEventListener('visibilitychange', hide);
     window.addEventListener('pagehide', leave);
-    return () => { leave(); window.removeEventListener('pagehide', leave); };
-  }, [speech, director]);
+    return () => {
+      leave();
+      window.removeEventListener('pagehide', leave);
+      document.removeEventListener('visibilitychange', hide);
+    };
+  }, [speech, director, dictation]);
 
   useLayoutEffect(() => {
     const list = transcript.current;
@@ -92,6 +110,7 @@ function App() {
   }
 
   function reset() {
+    dictation.cancel();
     request.current?.abort();
     request.current = null;
     speech.forget();
@@ -106,7 +125,8 @@ function App() {
   async function send(event) {
     event.preventDefault();
     const text = draft.trim();
-    if (!text || request.current) return;
+    if (!text || request.current || dictation.active()) return;
+    if (mic.note) dictation.cancel();
     const controller = new AbortController();
     request.current = controller;
     speech.forget();
@@ -197,7 +217,7 @@ function App() {
             {error ? <><span role="alert">{error}</span><button type="button" onClick={restore}>Edit and retry</button></> :
               latest.role === 'assistant' && <>
                 {playing ? <button type="button" onClick={speech.stop}><Icon name="stop" size={18}/>Stop speech</button> :
-                  <button type="button" onClick={() => speech.play(latest.content)}>
+                  <button type="button" disabled={dictating} onClick={() => speech.play(latest.content)}>
                     <Icon name="replay" size={17}/>Replay response
                   </button>}
                 {audio === 'loading' && <span>Preparing voice…</span>}
@@ -210,19 +230,38 @@ function App() {
         <form className="composer flex shrink-0 items-end" onSubmit={send}>
           <textarea aria-label="Your message" rows={1} maxLength={2000} autoComplete="off" ref={input}
             placeholder={empty ? 'Share a thought…' : 'Share what’s on your mind…'}
-            value={draft} onChange={e => setDraft(e.target.value)} readOnly={pending || !!error}
+            value={draft} onChange={e => {
+              if (mic.note && !dictating) dictation.cancel();
+              setDraft(e.target.value);
+            }} readOnly={pending || !!error}
             onKeyDown={e => {
               if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) send(e);
             }}/>
-          <button type="submit" aria-label="Send message" disabled={!draft.trim() || pending || !!error}
+          <button type="button" className="mic" data-active={dictating} aria-label={micLabel}
+            title={playing ? 'Stop speech before dictating' : micLabel}
+            disabled={playing || pending || !!error || (!dictating && draft.length >= 2000)}
+            onClick={() => {
+              if (recording) dictation.finish();
+              else if (dictating) dictation.cancel();
+              else dictation.start();
+            }}>
+            <Icon name={dictating ? 'stop' : 'microphone'} size={21}/>
+          </button>
+          <button type="submit" aria-label="Send message" disabled={!draft.trim() || pending || !!error || dictating}
             className="send grid shrink-0 place-items-center rounded-full">
             <Icon name="send" size={24}/>
           </button>
         </form>
-        <p className="privacy flex items-center justify-center gap-1.5"><Icon name="lock" size={14}/>This chat stays on this device</p>
+        {mic.note ? <p className="mic-note" role="status" data-recording={recording}>{mic.note}</p> :
+          <p className="privacy flex items-center justify-center gap-1.5"><Icon name="lock" size={14}/>This chat stays on this device</p>}
       </section>
     </main>
   </div>;
 }
 
-createRoot(document.getElementById('root')).render(<App/>);
+function Entry() {
+  const [started, setStarted] = useState(false);
+  return started ? <App/> : <Introduction onBegin={() => setStarted(true)}/>;
+}
+
+createRoot(document.getElementById('root')).render(<Entry/>);

@@ -1,5 +1,11 @@
 # Between Us experiment log
 
+## Reflective follow-ups and playback · 13 December 2026
+
+Saved the prior system instructions before comparing the requested text on three fictional two-turn conversations. Changing the text alone left the opening turns without a question. Giving Gemma a separate field increased question frequency. Directing follow-ups toward the newest detail helped with a correction about a meeting. Kept those changes and added an exception for direct recall after a failed browser case. A focused retest correctly recalled the earlier worry. See the [comparison, limitations and timings](DEVELOPMENT_REPORT.md).
+
+Kept Gemma and Libra Nina unchanged. During a 19.90-second reply the replacement talking clip looped three times without a transition to rest. Removing it in the test browser activated the original speaking clip. A synthetic Nina utterance passed through the optional local whisper.cpp decoder into an editable draft. The test used no physical microphone. The welcome screen and chat were checked at desktop and phone widths.
+
 ## Gemma, Libra and prerecorded expression · 13 December 2026
 
 **Question** · Can the existing Gemma instance hold a short conversation while a local voice and character respond to what was said?

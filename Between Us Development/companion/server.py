@@ -9,11 +9,13 @@ import os
 from pathlib import Path
 import re
 import signal
+import subprocess
 import threading
 from urllib.parse import urlsplit
 import webbrowser
 
 import conversation
+import dictation
 import speech
 
 HERE = Path(__file__).resolve().parent
@@ -24,6 +26,7 @@ PORT = int(os.environ.get("BETWEEN_US_PORT", "8766"))
 ORIGIN = f"http://{HOST}:{PORT}"
 CHAT_LOCK = threading.Lock()
 AUDIO_LOCK = threading.Lock()
+DICTATION_LOCK = threading.Lock()
 MEDIA = {
     "/media/robot.png": ROOT / "between_us_project_backup/assets/robot.png",
     "/media/portrait.png": ROOT / "ChatGPT Image 11 Dec 2026, 19_28_19.png",
@@ -114,6 +117,8 @@ class Handler(BaseHTTPRequestHandler):
         if not self.allowed():
             return self.result(403, error="Use the address shown in the launcher.")
         path = urlsplit(self.path).path
+        if path == "/api/transcribe":
+            return self.result(200, available=dictation.available())
         if path in ("/", "/index.html"):
             file = DIST / "index.html"
         elif re.fullmatch(r"/assets/[\w.-]+\.(?:css|js|woff2)", path):
@@ -147,10 +152,32 @@ class Handler(BaseHTTPRequestHandler):
         except (BrokenPipeError, ConnectionResetError):
             pass
 
+    def dictate(self):
+        try:
+            size = int(self.headers.get("Content-Length", "0"))
+            if not 8000 <= size <= dictation.MAX_BYTES or size % 2:
+                raise ValueError()
+            with DICTATION_LOCK:
+                words = dictation.transcribe(self.rfile.read(size))
+            if not words:
+                raise ValueError()
+        except ValueError:
+            return self.result(400, error="No clear speech detected. Try again or type.")
+        except (OSError, subprocess.SubprocessError):
+            return self.result(503, error="Local dictation is unavailable. You can still type.")
+        self.result(200, text=words)
+
     def do_POST(self):
+        is_audio = self.path == "/api/transcribe"
+        expected = "application/octet-stream" if is_audio else "application/json"
         if (not self.allowed() or self.headers.get("Origin") != ORIGIN
-                or self.headers.get_content_type() != "application/json"):
+                or self.headers.get_content_type() != expected):
             return self.result(403, error="Use the local Between Us page.")
+        if is_audio:
+            try:
+                return self.dictate()
+            except (BrokenPipeError, ConnectionResetError):
+                return
         if self.path not in ("/api/chat", "/api/speech"):
             return self.result(404, error="Unknown request.")
         try:
