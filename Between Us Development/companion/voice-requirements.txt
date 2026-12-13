@@ -1,0 +1,6 @@
+libra-tts @ https://github.com/ekambrar100/Libra-TTS/archive/2642632179db91866041ba1a90d0988705217a09.zip
+mlx==0.32.5
+huggingface_hub==2.7.0
+numpy==2.5.5
+soundfile==0.14.0
+tokenizers==0.23.3

@@ -1,0 +1,9 @@
+{
+  "rest":      { "file": "neutral.mp4",   "fallback": "idle.mp4" },
+  "listening": { "file": "listening.mp4", "duration": 1650 },
+  "thinking":  { "file": "thinking.mp4" },
+  "empathy":   { "file": "empathy.mp4",   "duration": 2050 },
+  "happy":     { "file": "smiling.mp4",   "duration": 1850 },
+  "concern":   { "file": "empathy.mp4",   "duration": 1750 },
+  "talking":   { "file": "speaking.mp4" }
+}

@@ -1,0 +1,25 @@
+# Local artwork, captures, audio and working files
+*.mp4
+*.mov
+*.webp
+*.wav
+*.aiff
+*.m4a
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+.local/
+__pycache__/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*memories*.json
+*.sqlite*
+*.safetensors
+*.gguf
+*.zip
+node_modules/
+dist/
